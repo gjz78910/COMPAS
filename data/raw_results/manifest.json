@@ -1,0 +1,370 @@
+{
+  "_comment": "Maps every reported comparison to its raw file, nested key, and expected problem count. scripts/recompute_statistics.py validates exact problem-ID equality and sample counts before computing paired statistics.",
+  "_supporting_records": {
+    "figure2_exploratory_records": {
+      "path": "data/exploratory_records/deepseek_non_test_records.jsonl",
+      "description": "Figure 2 non-test historical DeepSeek evaluation records"
+    },
+    "xgboost_router_decisions": {
+      "path": "data/router_analysis/xgboost_v6_decisions.json",
+      "description": "Sanitized per-task decisions from the XGBoost router sensitivity run"
+    }
+  },
+  "lcb_v6_seed42": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_v6_seed42_default.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed42_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_v6_seed42_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_v6_seed42_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_v6_seed42_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "lcb_v6_seed7": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_v6_seed7_default.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed7_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_v6_seed7_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_v6_seed7_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_v6_seed7_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "lcb_v6_seed123": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_v6_seed123_default.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed123_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_v6_seed123_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_v6_seed123_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_v6_seed123_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "lcb_v6_seed2024": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_v6_seed2024_default.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed2024_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_v6_seed2024_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_v6_seed2024_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_v6_seed2024_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "lcb_v6_seed31337": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_v6_seed31337_default.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed31337_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_v6_seed31337_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_v6_seed31337_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_v6_seed31337_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "lcb_random_split_seed42": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 90,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_random_split_seed42_default.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_random_split_seed42_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_random_split_seed42_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_random_split_seed42_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_random_split_seed42_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "swebench_verified_mini_seed123": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 50,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/swebench_verified_mini_seed123_default.json",
+        "key": "methods.DefaultReplay"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/swebench_verified_mini_seed123_compas.json",
+        "key": null
+      },
+      "EcoTune": {
+        "path": "data/raw_results/swebench_verified_mini_seed123_ecotune.json",
+        "key": "methods.EcoTune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/swebench_verified_mini_seed123_promisetune.json",
+        "key": "methods.PromiseTune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/swebench_verified_mini_seed123_routellm.json",
+        "key": "methods.RouteLLM"
+      }
+    }
+  },
+  "lcb_devstral_seed42": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_devstral_seed42_default.json",
+        "key": null
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_devstral_seed42_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_devstral_seed42_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_devstral_seed42_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_devstral_seed42_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "lcb_qwen_seed42": {
+    "baseline": "Default-plus",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default-plus": {
+        "path": "data/raw_results/lcb_qwen_seed42_default_plus.json",
+        "key": "compas"
+      },
+      "Default-flash": {
+        "path": "data/raw_results/lcb_qwen_seed42_default_flash.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_qwen_seed42_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_qwen_seed42_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_qwen_seed42_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_qwen_seed42_routellm.json",
+        "key": "routellm"
+      }
+    }
+  },
+  "lcb_component_ablation_seed42": {
+    "baseline": "No-Model-Selection",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Full COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed42_compas.json",
+        "key": "compas"
+      },
+      "No-Model-Selection": {
+        "path": "data/raw_results/lcb_component_ablation_seed42_baseline_singlemodel.json",
+        "key": "compas"
+      },
+      "No-Decoding-Search": {
+        "path": "data/raw_results/lcb_component_ablation_seed42_promptonly.json",
+        "key": "compas"
+      },
+      "No-Prompt-Search": {
+        "path": "data/raw_results/lcb_component_ablation_seed42_configonly.json",
+        "key": "compas"
+      },
+      "No-History-Pack": {
+        "path": "data/raw_results/lcb_component_ablation_seed42_nohistory.json",
+        "key": "compas"
+      },
+      "No-History-Compacting": {
+        "path": "data/raw_results/lcb_component_ablation_seed42_nohistory_compacting.json",
+        "key": "compas"
+      },
+      "No-Task-Grouping": {
+        "path": "data/raw_results/lcb_component_ablation_seed42_flatgrouping.json",
+        "key": "compas"
+      }
+    }
+  },
+  "lcb_sensitivity_seed42": {
+    "baseline": "Full COMPAS",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Full COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed42_compas.json",
+        "key": "compas"
+      },
+      "Difficulty-Only Grouping": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_difficulty_only.json",
+        "key": "compas"
+      },
+      "XGBoost Difficulty Predictor": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_router_xgboost.json",
+        "key": "compas"
+      },
+      "k-NN Difficulty Predictor": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_router_knn.json",
+        "key": "compas",
+        "wilcoxon_mode": "conservative_tie_rounding"
+      },
+      "Half Search Budget (0.5M Tokens)": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_budget_half.json",
+        "key": "compas"
+      },
+      "Double Search Budget (2M Tokens)": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_budget_double.json",
+        "key": "compas"
+      },
+      "Short Context": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_reflect_2_2.json",
+        "key": "compas"
+      },
+      "Flash Reflect": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_reflection_flash.json",
+        "key": "compas"
+      },
+      "Max-Pass Pareto": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_pareto_max_pass.json",
+        "key": "compas"
+      },
+      "Min-Cost Pareto": {
+        "path": "data/raw_results/lcb_sensitivity_seed42_pareto_min_cost.json",
+        "key": "compas"
+      }
+    }
+  },
+  "lcb_primary_raw_budget": {
+    "baseline": "Default",
+    "metric": "pass_at_1",
+    "expected_problem_count": 175,
+    "methods": {
+      "Default": {
+        "path": "data/raw_results/lcb_v6_seed42_default.json",
+        "key": "compas"
+      },
+      "COMPAS": {
+        "path": "data/raw_results/lcb_v6_seed42_compas.json",
+        "key": "compas"
+      },
+      "EcoTune": {
+        "path": "data/raw_results/lcb_v6_seed42_ecotune.json",
+        "key": "ecotune"
+      },
+      "PromiseTune": {
+        "path": "data/raw_results/lcb_v6_seed42_promisetune.json",
+        "key": "promisetune"
+      },
+      "RouteLLM": {
+        "path": "data/raw_results/lcb_primary_raw_budget_routellm.json",
+        "key": null
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+comparison,method,pass_rank,cost_rank,time_rank
+LCB v6-only (five seeds),Default,4,3,1
+LCB v6-only (five seeds),COMPAS,1,1,2
+LCB v6-only (five seeds),EcoTune,5,5,5
+LCB v6-only (five seeds),PromiseTune,3,4,4
+LCB v6-only (five seeds),RouteLLM,2,2,3

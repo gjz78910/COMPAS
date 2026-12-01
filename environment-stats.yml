@@ -1,0 +1,18 @@
+name: compas-artifact-stats
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.20
+  - numpy=2.2.6
+  - matplotlib=3.10.9
+  - r-base=4.5.3
+  - r-car=3.1_5
+  - r-effsize=0.8.1
+  - r-forecast=9.0.2
+  - r-lme4=2.0_6
+  - r-nlme=3.1_170
+  - r-reshape2=1.4.5
+  - rpy2=3.6.7
+  - pip
+  - pip:
+      - scipy==1.13.1

@@ -1,0 +1,1498 @@
+{
+  "methodology": {
+    "single_seed_pass_ci": "problem bootstrap, 10000 resamples",
+    "single_seed_cost_ci": "problem bootstrap of online cost plus fixed offline cost, 10000 resamples",
+    "single_seed_runtime_ci": "not reported because an interval requires repeated runtime observations",
+    "five_seed_pass_uncertainty": "sample SD over five independent seed aggregates",
+    "five_seed_resources": "total API cost and wall-clock time summed over five independent seed runs",
+    "rank": "Scott-Knott ESD using R ScottKnottESD with version=np only over five independent v6-only seed aggregates; package groups are ordered by observed group mean so rank 1 is best; lower cost and time are negated before ranking",
+    "input_token_fraction": {
+      "deepseek-v4-pro": 0.154,
+      "deepseek-v4-flash": 0.097,
+      "devstral-large": 0.736,
+      "devstral-small": 0.597,
+      "qwen3.5-plus": 0.269,
+      "qwen3.5-flash": 0.106
+    }
+  },
+  "main_seed": {
+    "v6_only_seed42": {
+      "Default": {
+        "pass_at_1": {
+          "value": 0.4057142857142857,
+          "ci95": [
+            0.3314285714285714,
+            0.48
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 5.0
+        },
+        "cost_usd": {
+          "value": 14.670189690000004,
+          "ci95": [
+            12.836543055082501,
+            16.5873690386625
+          ],
+          "rank": null,
+          "shade_percent": 18.8
+        },
+        "runtime_hours": {
+          "value": 6.858220117290815,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 25.0
+        }
+      },
+      "COMPAS": {
+        "pass_at_1": {
+          "value": 0.528,
+          "ci95": [
+            0.45599999999999996,
+            0.6017142857142858
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 25.0
+        },
+        "cost_usd": {
+          "value": 4.915400829779999,
+          "ci95": [
+            4.3358378037800005,
+            5.499221850780001
+          ],
+          "rank": null,
+          "shade_percent": 25.0
+        },
+        "runtime_hours": {
+          "value": 9.855392477379905,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 24.6
+        }
+      },
+      "EcoTune": {
+        "pass_at_1": {
+          "value": 0.45885714285714285,
+          "ci95": [
+            0.39199999999999996,
+            0.5257142857142857
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 13.7
+        },
+        "cost_usd": {
+          "value": 36.57024137052001,
+          "ci95": [
+            32.17493066255326,
+            41.105370272537996
+          ],
+          "rank": null,
+          "shade_percent": 5.0
+        },
+        "runtime_hours": {
+          "value": 149.06460754209095,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 5.0
+        }
+      },
+      "PromiseTune": {
+        "pass_at_1": {
+          "value": 0.41714285714285715,
+          "ci95": [
+            0.34285714285714286,
+            0.49142857142857144
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 6.9
+        },
+        "cost_usd": {
+          "value": 15.399252105119995,
+          "ci95": [
+            13.554869828760001,
+            17.240207536305
+          ],
+          "rank": null,
+          "shade_percent": 18.4
+        },
+        "runtime_hours": {
+          "value": 11.350616865621673,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 24.4
+        }
+      },
+      "RouteLLM": {
+        "pass_at_1": {
+          "value": 0.41714285714285715,
+          "ci95": [
+            0.34285714285714286,
+            0.49142857142857144
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 6.9
+        },
+        "cost_usd": {
+          "value": 4.897775035000001,
+          "ci95": [
+            4.314078495000001,
+            5.507890695
+          ],
+          "rank": null,
+          "shade_percent": 25.0
+        },
+        "runtime_hours": {
+          "value": 12.917464975184865,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 24.1
+        }
+      }
+    },
+    "random30_seed42": {
+      "Default": {
+        "pass_at_1": {
+          "value": 0.5555555555555556,
+          "ci95": [
+            0.45555555555555555,
+            0.6555555555555556
+          ],
+          "rank": null,
+          "n_problems": 90,
+          "samples_per_problem": 10,
+          "shade_percent": 13.0
+        },
+        "cost_usd": {
+          "value": 5.043850351800001,
+          "ci95": [
+            3.92903799288,
+            6.2080381896
+          ],
+          "rank": null,
+          "shade_percent": 18.3
+        },
+        "runtime_hours": {
+          "value": 2.7098627737495633,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 25.0
+        }
+      },
+      "COMPAS": {
+        "pass_at_1": {
+          "value": 0.6222222222222222,
+          "ci95": [
+            0.5222222222222223,
+            0.7222222222222222
+          ],
+          "rank": null,
+          "n_problems": 90,
+          "samples_per_problem": 10,
+          "shade_percent": 25.0
+        },
+        "cost_usd": {
+          "value": 1.0948340741799998,
+          "ci95": [
+            0.857832636815,
+            1.3564684383249999
+          ],
+          "rank": null,
+          "shade_percent": 25.0
+        },
+        "runtime_hours": {
+          "value": 5.476641010310915,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 24.0
+        }
+      },
+      "EcoTune": {
+        "pass_at_1": {
+          "value": 0.5111111111111111,
+          "ci95": [
+            0.4111111111111111,
+            0.6111111111111112
+          ],
+          "rank": null,
+          "n_problems": 90,
+          "samples_per_problem": 10,
+          "shade_percent": 5.0
+        },
+        "cost_usd": {
+          "value": 11.86399736808,
+          "ci95": [
+            10.187376528127501,
+            13.631640796800001
+          ],
+          "rank": null,
+          "shade_percent": 6.8
+        },
+        "runtime_hours": {
+          "value": 8.215482440921996,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 23.0
+        }
+      },
+      "PromiseTune": {
+        "pass_at_1": {
+          "value": 0.5955555555555555,
+          "ci95": [
+            0.5,
+            0.6866666666666666
+          ],
+          "rank": null,
+          "n_problems": 90,
+          "samples_per_problem": 10,
+          "shade_percent": 20.2
+        },
+        "cost_usd": {
+          "value": 12.940240353690001,
+          "ci95": [
+            10.44186571454325,
+            15.556105333236
+          ],
+          "rank": null,
+          "shade_percent": 5.0
+        },
+        "runtime_hours": {
+          "value": 57.414437649382485,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 5.0
+        }
+      },
+      "RouteLLM": {
+        "pass_at_1": {
+          "value": 0.5555555555555556,
+          "ci95": [
+            0.4444444444444444,
+            0.6555555555555556
+          ],
+          "rank": null,
+          "n_problems": 90,
+          "samples_per_problem": 10,
+          "shade_percent": 13.0
+        },
+        "cost_usd": {
+          "value": 2.18785489384,
+          "ci95": [
+            1.8300968597449996,
+            2.5594190787549995
+          ],
+          "rank": null,
+          "shade_percent": 23.2
+        },
+        "runtime_hours": {
+          "value": 5.3755678618616525,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 24.0
+        }
+      }
+    }
+  },
+  "five_seed_v6_only": {
+    "Default": {
+      "pass_at_1": {
+        "value": 0.4137142857142857,
+        "mean_per_seed": 0.4137142857142857,
+        "sd": 0.011849395059044414,
+        "rank": 4,
+        "seed_values": [
+          0.4057142857142857,
+          0.4342857142857143,
+          0.4114285714285714,
+          0.4057142857142857,
+          0.4114285714285714
+        ],
+        "n_seeds": 5,
+        "shade_percent": 6.0
+      },
+      "cost_usd": {
+        "value": 71.8239044835,
+        "mean_per_seed": 14.364780896700001,
+        "sd": 0.2765246542441655,
+        "rank": 3,
+        "seed_values": [
+          14.670189690000004,
+          14.303334571499999,
+          14.638045199699999,
+          14.119919057399999,
+          14.092415964900002
+        ],
+        "n_seeds": 5,
+        "shade_percent": 17.1
+      },
+      "runtime_hours": {
+        "value": 37.573045564360086,
+        "mean_per_seed": 7.514609112872018,
+        "sd": 0.40419012102407786,
+        "rank": 1,
+        "seed_values": [
+          6.858220117290815,
+          7.585079072184032,
+          7.97201263639662,
+          7.588613284164005,
+          7.569120454324616
+        ],
+        "n_seeds": 5,
+        "shade_percent": 25.0
+      }
+    },
+    "COMPAS": {
+      "pass_at_1": {
+        "value": 0.5155428571428572,
+        "mean_per_seed": 0.5155428571428572,
+        "sd": 0.016464680813356634,
+        "rank": 1,
+        "seed_values": [
+          0.528,
+          0.5068571428571429,
+          0.49714285714285716,
+          0.5371428571428571,
+          0.5085714285714286
+        ],
+        "n_seeds": 5,
+        "shade_percent": 25.0
+      },
+      "cost_usd": {
+        "value": 11.838825665799998,
+        "mean_per_seed": 2.36776513316,
+        "sd": 1.4243264978282693,
+        "rank": 1,
+        "seed_values": [
+          4.915400829779999,
+          1.7655578802399998,
+          1.7276684270999998,
+          1.7099317820199995,
+          1.7202667466599997
+        ],
+        "n_seeds": 5,
+        "shade_percent": 25.0
+      },
+      "runtime_hours": {
+        "value": 48.9222365760141,
+        "mean_per_seed": 9.78444731520282,
+        "sd": 1.6948708029379906,
+        "rank": 2,
+        "seed_values": [
+          9.855392477379905,
+          12.462972508271536,
+          9.688426018555958,
+          9.082703459991349,
+          7.832742111815347
+        ],
+        "n_seeds": 5,
+        "shade_percent": 24.6
+      }
+    },
+    "EcoTune": {
+      "pass_at_1": {
+        "value": 0.40845714285714285,
+        "mean_per_seed": 0.40845714285714285,
+        "sd": 0.04605657567888983,
+        "rank": 5,
+        "seed_values": [
+          0.45885714285714285,
+          0.45885714285714285,
+          0.37142857142857144,
+          0.3765714285714286,
+          0.3765714285714285
+        ],
+        "n_seeds": 5,
+        "shade_percent": 5.0
+      },
+      "cost_usd": {
+        "value": 164.2456573878,
+        "mean_per_seed": 32.84913147756,
+        "sd": 2.7207810709512197,
+        "rank": 5,
+        "seed_values": [
+          36.57024137052001,
+          34.81072311279,
+          31.223184078840003,
+          31.543169109660003,
+          30.098339715989994
+        ],
+        "n_seeds": 5,
+        "shade_percent": 5.0
+      },
+      "runtime_hours": {
+        "value": 598.4392642743984,
+        "mean_per_seed": 119.68785285487968,
+        "sd": 56.8040192690934,
+        "rank": 5,
+        "seed_values": [
+          149.06460754209095,
+          151.09119599699974,
+          18.544239654607242,
+          142.41770456171034,
+          137.3215165189902
+        ],
+        "n_seeds": 5,
+        "shade_percent": 5.0
+      }
+    },
+    "PromiseTune": {
+      "pass_at_1": {
+        "value": 0.4178285714285715,
+        "mean_per_seed": 0.4178285714285715,
+        "sd": 0.023977540511478473,
+        "rank": 3,
+        "seed_values": [
+          0.41714285714285715,
+          0.45885714285714285,
+          0.4034285714285714,
+          0.3988571428571429,
+          0.41085714285714287
+        ],
+        "n_seeds": 5,
+        "shade_percent": 6.8
+      },
+      "cost_usd": {
+        "value": 110.53838644983,
+        "mean_per_seed": 22.107677289966,
+        "sd": 9.721536195516489,
+        "rank": 4,
+        "seed_values": [
+          15.399252105119995,
+          34.12368293742001,
+          14.837903146560002,
+          31.27018555218,
+          14.907362708549998
+        ],
+        "n_seeds": 5,
+        "shade_percent": 12.0
+      },
+      "runtime_hours": {
+        "value": 454.9040025596354,
+        "mean_per_seed": 90.98080051192707,
+        "sd": 55.4051498055097,
+        "rank": 4,
+        "seed_values": [
+          11.350616865621673,
+          147.37004251976808,
+          77.83986339435313,
+          140.18548651046223,
+          78.15799326943026
+        ],
+        "n_seeds": 5,
+        "shade_percent": 10.1
+      }
+    },
+    "RouteLLM": {
+      "pass_at_1": {
+        "value": 0.44800000000000006,
+        "mean_per_seed": 0.44800000000000006,
+        "sd": 0.01742622935083076,
+        "rank": 2,
+        "seed_values": [
+          0.42857142857142855,
+          0.4685714285714286,
+          0.4342857142857143,
+          0.44571428571428573,
+          0.46285714285714286
+        ],
+        "n_seeds": 5,
+        "shade_percent": 12.4
+      },
+      "cost_usd": {
+        "value": 39.08579216849999,
+        "mean_per_seed": 7.817158433699999,
+        "sd": 0.10297378775289863,
+        "rank": 2,
+        "seed_values": [
+          7.7751826306,
+          7.883593724159999,
+          7.783915611779999,
+          7.954017322019999,
+          7.689082879939999
+        ],
+        "n_seeds": 5,
+        "shade_percent": 21.4
+      },
+      "runtime_hours": {
+        "value": 192.01029189189276,
+        "mean_per_seed": 38.402058378378555,
+        "sd": 0.2371671278731302,
+        "rank": 3,
+        "seed_values": [
+          38.19528280794621,
+          38.49406207720438,
+          38.482120995985134,
+          38.708168767359524,
+          38.1306572433975
+        ],
+        "n_seeds": 5,
+        "shade_percent": 19.5
+      }
+    }
+  },
+  "cross_model_seed42": {
+    "devstral": {
+      "Default": {
+        "pass_at_1": {
+          "value": 0.2057142857142857,
+          "ci95": [
+            0.14857142857142858,
+            0.26857142857142857
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 5.0
+        },
+        "cost_usd": {
+          "value": 0.11168685440000001,
+          "ci95": [
+            0.10157090263999999,
+            0.12457162136000001
+          ],
+          "rank": null,
+          "shade_percent": 25.0
+        },
+        "runtime_hours": {
+          "value": 0.11823635306623247,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 25.0
+        }
+      },
+      "COMPAS": {
+        "pass_at_1": {
+          "value": 0.2714285714285714,
+          "ci95": [
+            0.2074285714285714,
+            0.33542857142857146
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 20.0
+        },
+        "cost_usd": {
+          "value": 1.3765890432,
+          "ci95": [
+            1.3206409039200002,
+            1.43662235168
+          ],
+          "rank": null,
+          "shade_percent": 18.2
+        },
+        "runtime_hours": {
+          "value": 7.325657163394822,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 11.9
+        }
+      },
+      "EcoTune": {
+        "pass_at_1": {
+          "value": 0.29314285714285715,
+          "ci95": [
+            0.23028571428571426,
+            0.3571571428571427
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 25.0
+        },
+        "cost_usd": {
+          "value": 3.8179459456000004,
+          "ci95": [
+            3.5905423534400005,
+            4.06446038672
+          ],
+          "rank": null,
+          "shade_percent": 5.0
+        },
+        "runtime_hours": {
+          "value": 11.091332857277658,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 5.0
+        }
+      },
+      "PromiseTune": {
+        "pass_at_1": {
+          "value": 0.25885714285714284,
+          "ci95": [
+            0.19942857142857143,
+            0.3194285714285714
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 17.2
+        },
+        "cost_usd": {
+          "value": 3.5363644096,
+          "ci95": [
+            3.39443981928,
+            3.68411101624
+          ],
+          "rank": null,
+          "shade_percent": 6.5
+        },
+        "runtime_hours": {
+          "value": 7.687236354549726,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 11.2
+        }
+      },
+      "RouteLLM": {
+        "pass_at_1": {
+          "value": 0.2057142857142857,
+          "ci95": [
+            0.14857142857142858,
+            0.26285714285714284
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 5.0
+        },
+        "cost_usd": {
+          "value": 2.2051241472000003,
+          "ci95": [
+            2.1313295784000004,
+            2.3030812392
+          ],
+          "rank": null,
+          "shade_percent": 13.7
+        },
+        "runtime_hours": {
+          "value": 1.4997664661539925,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 22.5
+        }
+      }
+    },
+    "qwen3.5": {
+      "Default-plus": {
+        "pass_at_1": {
+          "value": 0.3314285714285714,
+          "ci95": [
+            0.26285714285714284,
+            0.4
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 15.0
+        },
+        "cost_usd": {
+          "value": 6.290563527300001,
+          "ci95": [
+            5.000713256857501,
+            7.679824428217499
+          ],
+          "rank": null,
+          "shade_percent": 19.5
+        },
+        "runtime_hours": {
+          "value": 3.31741456217236,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 25.0
+        }
+      },
+      "COMPAS": {
+        "pass_at_1": {
+          "value": 0.4057142857142857,
+          "ci95": [
+            0.33885714285714286,
+            0.4742857142857143
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 25.0
+        },
+        "cost_usd": {
+          "value": 1.0059524519000003,
+          "ci95": [
+            0.8584864339525001,
+            1.1757247902325003
+          ],
+          "rank": null,
+          "shade_percent": 25.0
+        },
+        "runtime_hours": {
+          "value": 15.256358466678195,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 20.8
+        }
+      },
+      "EcoTune": {
+        "pass_at_1": {
+          "value": 0.35028571428571426,
+          "ci95": [
+            0.28455714285714284,
+            0.4165714285714286
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 17.5
+        },
+        "cost_usd": {
+          "value": 20.248831267200003,
+          "ci95": [
+            17.54164440482,
+            23.1394705143
+          ],
+          "rank": null,
+          "shade_percent": 5.0
+        },
+        "runtime_hours": {
+          "value": 59.81581059747272,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 5.0
+        }
+      },
+      "PromiseTune": {
+        "pass_at_1": {
+          "value": 0.26857142857142857,
+          "ci95": [
+            0.2057142857142857,
+            0.33714285714285713
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 6.5
+        },
+        "cost_usd": {
+          "value": 7.0811128136,
+          "ci95": [
+            5.6063854002,
+            8.729132528600001
+          ],
+          "rank": null,
+          "shade_percent": 18.7
+        },
+        "runtime_hours": {
+          "value": 6.662590389450391,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 23.8
+        }
+      },
+      "RouteLLM": {
+        "pass_at_1": {
+          "value": 0.2571428571428571,
+          "ci95": [
+            0.19428571428571428,
+            0.32
+          ],
+          "rank": null,
+          "n_problems": 175,
+          "samples_per_problem": 10,
+          "shade_percent": 5.0
+        },
+        "cost_usd": {
+          "value": 3.524018802520001,
+          "ci95": [
+            3.0446673474100003,
+            4.019813859930001
+          ],
+          "rank": null,
+          "shade_percent": 22.4
+        },
+        "runtime_hours": {
+          "value": 4.171371623211437,
+          "ci95": null,
+          "rank": null,
+          "shade_percent": 24.7
+        }
+      }
+    }
+  },
+  "swebench": {
+    "overall": {
+      "Default": {
+        "pass_at_1": {
+          "value": 0.68,
+          "rank": null,
+          "shade_percent": 11.7
+        },
+        "cost_usd": {
+          "value": 31.089117660000003,
+          "rank": null,
+          "shade_percent": 9.4
+        },
+        "runtime_hours": {
+          "value": 10.275574385325115,
+          "rank": null,
+          "shade_percent": 6.6
+        }
+      },
+      "COMPAS": {
+        "pass_at_1": {
+          "value": 0.76,
+          "rank": null,
+          "shade_percent": 25.0
+        },
+        "cost_usd": {
+          "value": 37.367519205,
+          "rank": null,
+          "shade_percent": 5.0
+        },
+        "runtime_hours": {
+          "value": 6.831050567560726,
+          "rank": null,
+          "shade_percent": 22.1
+        }
+      },
+      "EcoTune": {
+        "pass_at_1": {
+          "value": 0.64,
+          "rank": null,
+          "shade_percent": 5.0
+        },
+        "cost_usd": {
+          "value": 29.795868475526458,
+          "rank": null,
+          "shade_percent": 10.3
+        },
+        "runtime_hours": {
+          "value": 6.9891289412975315,
+          "rank": null,
+          "shade_percent": 21.4
+        }
+      },
+      "PromiseTune": {
+        "pass_at_1": {
+          "value": 0.7,
+          "rank": null,
+          "shade_percent": 15.0
+        },
+        "cost_usd": {
+          "value": 25.90009349647759,
+          "rank": null,
+          "shade_percent": 13.0
+        },
+        "runtime_hours": {
+          "value": 6.198665274249183,
+          "rank": null,
+          "shade_percent": 25.0
+        }
+      },
+      "RouteLLM": {
+        "pass_at_1": {
+          "value": 0.7,
+          "rank": null,
+          "shade_percent": 15.0
+        },
+        "cost_usd": {
+          "value": 8.819449237648385,
+          "rank": null,
+          "shade_percent": 25.0
+        },
+        "runtime_hours": {
+          "value": 10.6309103360441,
+          "rank": null,
+          "shade_percent": 5.0
+        }
+      }
+    },
+    "by_difficulty": {
+      "Default": {
+        "Easy": {
+          "resolved": 16,
+          "tasks": 19,
+          "resolve_rate": 0.8421052631578947,
+          "shade_percent": 5.0
+        },
+        "Medium": {
+          "resolved": 17,
+          "tasks": 23,
+          "resolve_rate": 0.7391304347826086,
+          "shade_percent": 17.0
+        },
+        "Hard": {
+          "resolved": 1,
+          "tasks": 8,
+          "resolve_rate": 0.125,
+          "shade_percent": 5.0
+        }
+      },
+      "COMPAS": {
+        "Easy": {
+          "resolved": 17,
+          "tasks": 19,
+          "resolve_rate": 0.8947368421052632,
+          "shade_percent": 25.0
+        },
+        "Medium": {
+          "resolved": 19,
+          "tasks": 23,
+          "resolve_rate": 0.8260869565217391,
+          "shade_percent": 25.0
+        },
+        "Hard": {
+          "resolved": 2,
+          "tasks": 8,
+          "resolve_rate": 0.25,
+          "shade_percent": 25.0
+        }
+      },
+      "EcoTune": {
+        "Easy": {
+          "resolved": 17,
+          "tasks": 19,
+          "resolve_rate": 0.8947368421052632,
+          "shade_percent": 25.0
+        },
+        "Medium": {
+          "resolved": 14,
+          "tasks": 23,
+          "resolve_rate": 0.6086956521739131,
+          "shade_percent": 5.0
+        },
+        "Hard": {
+          "resolved": 1,
+          "tasks": 8,
+          "resolve_rate": 0.125,
+          "shade_percent": 5.0
+        }
+      },
+      "PromiseTune": {
+        "Easy": {
+          "resolved": 16,
+          "tasks": 19,
+          "resolve_rate": 0.8421052631578947,
+          "shade_percent": 5.0
+        },
+        "Medium": {
+          "resolved": 17,
+          "tasks": 23,
+          "resolve_rate": 0.7391304347826086,
+          "shade_percent": 17.0
+        },
+        "Hard": {
+          "resolved": 2,
+          "tasks": 8,
+          "resolve_rate": 0.25,
+          "shade_percent": 25.0
+        }
+      },
+      "RouteLLM": {
+        "Easy": {
+          "resolved": 16,
+          "tasks": 19,
+          "resolve_rate": 0.8421052631578947,
+          "shade_percent": 5.0
+        },
+        "Medium": {
+          "resolved": 17,
+          "tasks": 23,
+          "resolve_rate": 0.7391304347826086,
+          "shade_percent": 17.0
+        },
+        "Hard": {
+          "resolved": 2,
+          "tasks": 8,
+          "resolve_rate": 0.25,
+          "shade_percent": 25.0
+        }
+      }
+    }
+  },
+  "ablation_seed42": {
+    "Full COMPAS": {
+      "pass_at_1": {
+        "value": 0.528,
+        "ci95": [
+          0.45599999999999996,
+          0.6017142857142858
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 25.0
+      },
+      "cost_usd": {
+        "value": 4.915400829779999,
+        "ci95": [
+          4.3358378037800005,
+          5.499221850780001
+        ],
+        "rank": null,
+        "shade_percent": 24.6
+      },
+      "runtime_hours": {
+        "value": 9.855392477379905,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 13.4
+      }
+    },
+    "No-Model-Selection": {
+      "pass_at_1": {
+        "value": 0.44,
+        "ci95": [
+          0.3657142857142857,
+          0.5142857142857142
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 11.8
+      },
+      "cost_usd": {
+        "value": 4.709208482439999,
+        "ci95": [
+          4.140434618704999,
+          5.296271812754998
+        ],
+        "rank": null,
+        "shade_percent": 25.0
+      },
+      "runtime_hours": {
+        "value": 6.302280251251327,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 25.0
+      }
+    },
+    "No-Decoding-Search": {
+      "pass_at_1": {
+        "value": 0.46285714285714286,
+        "ci95": [
+          0.38857142857142857,
+          0.5371428571428571
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 15.3
+      },
+      "cost_usd": {
+        "value": 15.334951079369997,
+        "ci95": [
+          13.553990934315,
+          17.176085581785003
+        ],
+        "rank": null,
+        "shade_percent": 5.9
+      },
+      "runtime_hours": {
+        "value": 11.374968660341368,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 8.5
+      }
+    },
+    "No-Prompt-Search": {
+      "pass_at_1": {
+        "value": 0.41714285714285715,
+        "ci95": [
+          0.34285714285714286,
+          0.49142857142857144
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 8.4
+      },
+      "cost_usd": {
+        "value": 15.35713583664,
+        "ci95": [
+          13.618398158137502,
+          17.15257866855
+        ],
+        "rank": null,
+        "shade_percent": 5.8
+      },
+      "runtime_hours": {
+        "value": 12.437250146336027,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 5.0
+      }
+    },
+    "No-History-Pack": {
+      "pass_at_1": {
+        "value": 0.4114285714285714,
+        "ci95": [
+          0.33714285714285713,
+          0.4857142857142857
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 7.6
+      },
+      "cost_usd": {
+        "value": 15.006833966279997,
+        "ci95": [
+          13.2439999652025,
+          16.799164130677493
+        ],
+        "rank": null,
+        "shade_percent": 6.4
+      },
+      "runtime_hours": {
+        "value": 12.203508135345247,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 5.8
+      }
+    },
+    "No-History-Compacting": {
+      "pass_at_1": {
+        "value": 0.5028571428571429,
+        "ci95": [
+          0.42857142857142855,
+          0.5771428571428572
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 21.2
+      },
+      "cost_usd": {
+        "value": 4.814574380000002,
+        "ci95": [
+          4.232718805,
+          5.408836895
+        ],
+        "rank": null,
+        "shade_percent": 24.8
+      },
+      "runtime_hours": {
+        "value": 7.266354551845127,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 21.9
+      }
+    },
+    "No-Task-Grouping": {
+      "pass_at_1": {
+        "value": 0.3942857142857143,
+        "ci95": [
+          0.32571428571428573,
+          0.4685714285714286
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 5.0
+      },
+      "cost_usd": {
+        "value": 15.810830062560001,
+        "ci95": [
+          14.010263625345003,
+          17.6739162485925
+        ],
+        "rank": null,
+        "shade_percent": 5.0
+      },
+      "runtime_hours": {
+        "value": 12.303592529628013,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 5.4
+      }
+    }
+  },
+  "sensitivity_seed42": {
+    "Full COMPAS": {
+      "pass_at_1": {
+        "value": 0.528,
+        "ci95": [
+          0.45599999999999996,
+          0.6017142857142858
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 25.0
+      },
+      "cost_usd": {
+        "value": 4.915400829779999,
+        "ci95": [
+          4.3358378037800005,
+          5.499221850780001
+        ],
+        "rank": null,
+        "shade_percent": 20.1
+      },
+      "runtime_hours": {
+        "value": 9.855392477379905,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 19.8
+      }
+    },
+    "Difficulty-Only Grouping": {
+      "pass_at_1": {
+        "value": 0.4685714285714286,
+        "ci95": [
+          0.3942857142857143,
+          0.5428571428571428
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 14.3
+      },
+      "cost_usd": {
+        "value": 1.68505694588,
+        "ci95": [
+          1.5045443413,
+          1.8712813954449998
+        ],
+        "rank": null,
+        "shade_percent": 25.0
+      },
+      "runtime_hours": {
+        "value": 9.791952336364321,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 19.9
+      }
+    },
+    "XGBoost Difficulty Predictor": {
+      "pass_at_1": {
+        "value": 0.49714285714285716,
+        "ci95": [
+          0.4228571428571429,
+          0.5714285714285714
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 19.4
+      },
+      "cost_usd": {
+        "value": 4.73115088096,
+        "ci95": [
+          4.15318674596,
+          5.3216776359599995
+        ],
+        "rank": null,
+        "shade_percent": 20.4
+      },
+      "runtime_hours": {
+        "value": 8.231379537383715,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 22.5
+      }
+    },
+    "k-NN Difficulty Predictor": {
+      "pass_at_1": {
+        "value": 0.4514285714285714,
+        "ci95": [
+          0.37714285714285717,
+          0.5257142857142857
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 11.2
+      },
+      "cost_usd": {
+        "value": 1.7180605226399996,
+        "ci95": [
+          1.53832120211,
+          1.9030535123599996
+        ],
+        "rank": null,
+        "shade_percent": 25.0
+      },
+      "runtime_hours": {
+        "value": 9.173435669210223,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 20.9
+      }
+    },
+    "Half Search Budget (0.5M Tokens)": {
+      "pass_at_1": {
+        "value": 0.41714285714285715,
+        "ci95": [
+          0.3484285714285716,
+          0.49142857142857144
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 5.0
+      },
+      "cost_usd": {
+        "value": 14.635258755,
+        "ci95": [
+          12.850083610455002,
+          16.4714886730875
+        ],
+        "rank": null,
+        "shade_percent": 5.5
+      },
+      "runtime_hours": {
+        "value": 10.50558304409186,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 18.7
+      }
+    },
+    "Double Search Budget (2M Tokens)": {
+      "pass_at_1": {
+        "value": 0.46628571428571425,
+        "ci95": [
+          0.3931428571428571,
+          0.54
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 13.9
+      },
+      "cost_usd": {
+        "value": 14.954925793860005,
+        "ci95": [
+          13.18454725285425,
+          16.791995459655
+        ],
+        "rank": null,
+        "shade_percent": 5.0
+      },
+      "runtime_hours": {
+        "value": 18.759876979854372,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 5.0
+      }
+    },
+    "Short Context": {
+      "pass_at_1": {
+        "value": 0.44,
+        "ci95": [
+          0.3657142857142857,
+          0.5142857142857142
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 9.1
+      },
+      "cost_usd": {
+        "value": 1.7287418332799998,
+        "ci95": [
+          1.5478636338549998,
+          1.9168485401449995
+        ],
+        "rank": null,
+        "shade_percent": 24.9
+      },
+      "runtime_hours": {
+        "value": 9.291156416866514,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 20.7
+      }
+    },
+    "Flash Reflect": {
+      "pass_at_1": {
+        "value": 0.5028571428571429,
+        "ci95": [
+          0.42857142857142855,
+          0.5771428571428572
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 20.5
+      },
+      "cost_usd": {
+        "value": 4.639597500000001,
+        "ci95": [
+          4.062875480000001,
+          5.232626510000001
+        ],
+        "rank": null,
+        "shade_percent": 20.5
+      },
+      "runtime_hours": {
+        "value": 6.729829790923331,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 25.0
+      }
+    },
+    "Max-Pass Pareto": {
+      "pass_at_1": {
+        "value": 0.5085714285714286,
+        "ci95": [
+          0.4342857142857143,
+          0.5828571428571429
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 21.5
+      },
+      "cost_usd": {
+        "value": 4.607142900000001,
+        "ci95": [
+          4.0245346500000005,
+          5.191401085000001
+        ],
+        "rank": null,
+        "shade_percent": 20.6
+      },
+      "runtime_hours": {
+        "value": 10.906569007568889,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 18.1
+      }
+    },
+    "Min-Cost Pareto": {
+      "pass_at_1": {
+        "value": 0.5028571428571429,
+        "ci95": [
+          0.42857142857142855,
+          0.5771428571428572
+        ],
+        "rank": null,
+        "n_problems": 175,
+        "samples_per_problem": 10,
+        "shade_percent": 20.5
+      },
+      "cost_usd": {
+        "value": 4.680665660000001,
+        "ci95": [
+          4.103075990000001,
+          5.271224615
+        ],
+        "rank": null,
+        "shade_percent": 20.5
+      },
+      "runtime_hours": {
+        "value": 10.889218053619066,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 18.1
+      }
+    }
+  }
+}

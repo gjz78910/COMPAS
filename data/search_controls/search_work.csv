@@ -1,0 +1,14 @@
+variant,repeat,seed,search_tokens
+prompt_only_1m,1,42,1096292
+prompt_only_1m,2,42,1197105
+joint_2m,1,42,2212247
+joint_2m,2,42,2221155
+joint_1m,1,42,1213494
+joint_1m,2,42,1614923
+config_only_1m,1,42,1148119
+config_only_1m,2,42,1628087
+joint_no_probe_1m,1,42,1411125
+joint_no_probe_1m,2,42,1102893
+interface_only,1,42,1668239
+fixed_flash,1,42,1130586
+fixed_pro,1,42,1156359
