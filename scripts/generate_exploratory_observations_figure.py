@@ -607,7 +607,7 @@ def _plot_o3(metrics: dict, output: Path) -> None:
     raw_values = [values[key] for key in keys]
     ordered = [PERCENT * value for value in raw_values]
     errors = _ci_yerr(raw_values, [cis[key] for key in keys])
-    labels = ["Default", "Pooled-score\nselection", "Best config\nper group"]
+    labels = ["Default", "Tuned across\nall groups", "Best config\nper group"]
     bars = axis.bar(
         range(3), ordered, yerr=errors, capsize=2.5,
         error_kw={"elinewidth": 0.9, "ecolor": TEXT},
