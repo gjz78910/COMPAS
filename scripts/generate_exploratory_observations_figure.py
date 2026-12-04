@@ -599,7 +599,7 @@ def _plot_o2(metrics: dict, output: Path) -> None:
 
 
 def _plot_o3(metrics: dict, output: Path) -> None:
-    fig, axis = plt.subplots(figsize=(2.15, 1.65))
+    fig, axis = plt.subplots(figsize=(2.68, 1.65))
     _style(axis)
     values = metrics["observation_3"]["values"]
     cis = metrics["observation_3"]["cis"]
