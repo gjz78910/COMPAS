@@ -534,7 +534,7 @@ def _ci_yerr(values: list[float], cis: list[tuple[float, float]]) -> list[list[f
 
 
 def _plot_o1(metrics: dict, output: Path) -> None:
-    fig, axis = plt.subplots(figsize=(2.15, 1.65))
+    fig, axis = plt.subplots(figsize=(2.415, 1.65))
     _style(axis)
     raw_values = metrics["observation_1"]["values"]
     values = [PERCENT * value for value in raw_values]
@@ -599,7 +599,7 @@ def _plot_o2(metrics: dict, output: Path) -> None:
 
 
 def _plot_o3(metrics: dict, output: Path) -> None:
-    fig, axis = plt.subplots(figsize=(2.68, 1.65))
+    fig, axis = plt.subplots(figsize=(2.415, 1.65))
     _style(axis)
     values = metrics["observation_3"]["values"]
     cis = metrics["observation_3"]["cis"]
@@ -611,7 +611,7 @@ def _plot_o3(metrics: dict, output: Path) -> None:
     bars = axis.bar(
         range(3), ordered, yerr=errors, capsize=2.5,
         error_kw={"elinewidth": 0.9, "ecolor": TEXT},
-        color=[GRAY, ORANGE, BLUE], width=0.62,
+        color=[GRAY, ORANGE, BLUE], width=0.70,
     )
     axis.axhline(ordered[0], color="#666666", linewidth=0.9, linestyle="--")
     axis.set_ylabel("Mean group\nPass@1 (\\%)")
