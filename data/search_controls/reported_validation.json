@@ -1,0 +1,5 @@
+{
+  "searches": 6,
+  "minibatch_gains": 12,
+  "rejected_without_additional_solve": 9
+}

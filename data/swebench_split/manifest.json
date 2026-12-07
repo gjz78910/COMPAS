@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "dataset_split": "test",
+  "held_out_test_set": "SWE-bench Verified-mini",
+  "selection": {
+    "source_sample_mode": "random",
+    "source_seed": 123,
+    "source_sample_size": 50,
+    "overlap_exclusion": "Remove every source task present in Verified-mini",
+    "overlap_removed": 6,
+    "final_search_pool_size": 44,
+    "rationale": "The source sample matches the 50-task held-out set size. The seed was fixed before tuning, and overlap exclusion keeps offline search disjoint from final evaluation."
+  },
+  "difficulty_counts": {
+    "Easy": 20,
+    "Medium": 16,
+    "Hard": 8
+  },
+  "difficulty_ids": {
+    "Easy": [
+      "django__django-10097",
+      "django__django-11603",
+      "django__django-12419",
+      "django__django-13741",
+      "django__django-13933",
+      "django__django-14315",
+      "django__django-14580",
+      "django__django-14792",
+      "django__django-14915",
+      "django__django-15499",
+      "django__django-15863",
+      "django__django-16145",
+      "django__django-16899",
+      "psf__requests-1921",
+      "pydata__xarray-4094",
+      "scikit-learn__scikit-learn-13142",
+      "scikit-learn__scikit-learn-25232",
+      "sphinx-doc__sphinx-7910",
+      "sympy__sympy-15017",
+      "sympy__sympy-18189"
+    ],
+    "Medium": [
+      "astropy__astropy-12907",
+      "astropy__astropy-14365",
+      "astropy__astropy-7671",
+      "django__django-10973",
+      "django__django-11141",
+      "django__django-11292",
+      "django__django-11532",
+      "django__django-13964",
+      "django__django-15022",
+      "django__django-16493",
+      "matplotlib__matplotlib-24970",
+      "mwaskom__seaborn-3069",
+      "pytest-dev__pytest-7236",
+      "sympy__sympy-13647",
+      "sympy__sympy-15349",
+      "sympy__sympy-18698"
+    ],
+    "Hard": [
+      "astropy__astropy-13398",
+      "django__django-11400",
+      "django__django-14007",
+      "django__django-15503",
+      "django__django-16263",
+      "sympy__sympy-12489",
+      "sympy__sympy-17630",
+      "sympy__sympy-18199"
+    ]
+  },
+  "compas_default_failed_noninfra_counts": {
+    "Easy": 3,
+    "Medium": 7,
+    "Hard": 5
+  },
+  "compas_default_failed_noninfra_ids": {
+    "Easy": [
+      "django__django-14315",
+      "django__django-14792",
+      "psf__requests-1921"
+    ],
+    "Medium": [
+      "astropy__astropy-14365",
+      "astropy__astropy-7671",
+      "django__django-10973",
+      "django__django-11141",
+      "django__django-11532",
+      "django__django-15022",
+      "sympy__sympy-18698"
+    ],
+    "Hard": [
+      "astropy__astropy-13398",
+      "django__django-11400",
+      "django__django-16263",
+      "sympy__sympy-17630",
+      "sympy__sympy-18199"
+    ]
+  },
+  "train_ids_file": "train_ids_seed123_outside_verified_mini.txt",
+  "test_ids_file": "../verified_mini_split/test_ids.txt"
+}

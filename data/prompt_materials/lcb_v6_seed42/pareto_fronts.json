@@ -1,0 +1,43 @@
+{
+  "difficulty_Easy__type_functional": [
+    {
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "pass_at_1": 1.0,
+      "cost": 10133.0,
+      "accepted": true
+    }
+  ],
+  "difficulty_Easy__type_stdin": [
+    {
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "pass_at_1": 1.0,
+      "cost": 8115.0,
+      "accepted": true
+    }
+  ],
+  "difficulty_Medium__type_functional": [
+    {
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.1_p0.75_f0.1__ip1ff28bfe",
+      "pass_at_1": 0.25,
+      "cost": 51706.0,
+      "accepted": true
+    }
+  ],
+  "difficulty_Medium__type_stdin": [
+    {
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "pass_at_1": 1.0,
+      "cost": 47120.0,
+      "accepted": true
+    }
+  ],
+  "difficulty_Hard__type_functional": [
+    {
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ipee463e08",
+      "pass_at_1": 0.25,
+      "cost": 73179.0,
+      "accepted": true
+    }
+  ],
+  "difficulty_Hard__type_stdin": []
+}

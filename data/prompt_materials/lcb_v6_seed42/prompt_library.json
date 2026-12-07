@@ -1,0 +1,6 @@
+{
+  "f61a5f57": "Complete the function/method body given in the starter code. Do not add any import statements; all required libraries are already imported. Do not redefine the class or its structure. Ensure your code returns the correct output (do not print). Only output the method body code.",
+  "5a1a5f4a": "You will be given a problem specification and will generate a correct Python solution that matches the specification and passes all tests.",
+  "1ff28bfe": "Write a Python solution that passes all tests. If the problem includes a pre-written class or function, provide the full implementation without nesting classes inside one another. Do not add any import statements. The output must be a valid, runnable piece of code.",
+  "ee463e08": "You will be given a problem specification and will generate a correct Python solution that matches the specification and passes all tests. Before writing the code, silently reason about the problem: understand the constraints, design an efficient algorithm, anticipate edge cases, and verify correctness. Then write the final Python code as a class Solution with the required method. Ensure your implementation handles all test cases without returning None or raising runtime errors. Do not output your reasoning."
+}

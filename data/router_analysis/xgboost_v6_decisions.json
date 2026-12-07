@@ -1,0 +1,1581 @@
+{
+  "description": "Sanitized decisions from the completed XGBoost router run.",
+  "n_tasks": 175,
+  "decisions": [
+    {
+      "problem_id": "lcb_3674",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3677",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3687",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ipfbfe7eb7",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3692",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3696",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3697",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3701",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3704",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3705",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3708",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3709",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3714",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ipfbfe7eb7",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3717",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3720",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ipfbfe7eb7",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3721",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3722",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3723",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3725",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3731",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3733",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3736",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3737",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3739",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ipfbfe7eb7",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3743",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3744",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3747",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3748",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3750",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3751",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3753",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3754",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3759",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3760",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3762",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3763",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3764",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3765",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ipfbfe7eb7",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3768",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3770",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3771",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3773",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3776",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3777",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3778",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3779",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3781",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3783",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3784",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3785",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3786",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3788",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3789",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3791",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3793",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3794",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3795",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3799",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3801",
+      "task_type": "functional",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3805",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3809",
+      "task_type": "functional",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3811",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3817",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_3832",
+      "task_type": "functional",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ipf61a5f57",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc387_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc387_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc387_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc387_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc388_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc388_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc388_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc388_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc388_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc388_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc388_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc389_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc389_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc389_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc389_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc389_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc389_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc390_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc390_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc390_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc390_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc390_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc390_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc390_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc391_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc391_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc391_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc391_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc391_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc391_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc392_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc392_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc392_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc392_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc392_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc392_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc393_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc393_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc393_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc393_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc393_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc394_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc394_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc394_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc394_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc394_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc394_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc394_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc395_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc395_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc395_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc395_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc395_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc396_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc396_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc396_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc396_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc396_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc396_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc396_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc397_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc397_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc397_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc397_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc397_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc397_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc397_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc398_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc398_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc398_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc398_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc398_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc398_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc399_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc399_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc399_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc399_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc399_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc399_f",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc400_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Easy",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.55_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc400_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Easy",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc400_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc400_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc400_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_abc400_g",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc190_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc190_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc190_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc191_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc191_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc191_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc192_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc192_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc192_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc192_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc193_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc193_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc193_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc194_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc194_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc194_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc194_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc194_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc195_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Medium",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc195_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc195_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc195_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc195_e",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 10,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc196_a",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Medium",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc196_b",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc196_c",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    },
+    {
+      "problem_id": "lcb_arc196_d",
+      "task_type": "stdin",
+      "reference_difficulty": "Hard",
+      "predicted_difficulty": "Hard",
+      "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip64374d1e",
+      "n_passed": 0,
+      "n_total": 10
+    }
+  ]
+}

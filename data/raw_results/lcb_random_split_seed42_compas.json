@@ -1,0 +1,2445 @@
+{
+  "compas": {
+    "method": "COMPAS",
+    "offline_time_s": 13018.496636629105,
+    "offline_wall_time_s": 13018.496636629105,
+    "offline_simulated_time_s": 0.0,
+    "offline_tokens": 1099349,
+    "metadata": {
+      "compas_version": "v3",
+      "n_problems": 90,
+      "train_problem_ids": [
+        "lcb_3676",
+        "lcb_1873_D",
+        "lcb_2791",
+        "lcb_abc339_a",
+        "lcb_abc398_a",
+        "lcb_3447",
+        "lcb_3568",
+        "lcb_abc353_b",
+        "lcb_abc331_b",
+        "lcb_abc387_a",
+        "lcb_abc312_a",
+        "lcb_3606",
+        "lcb_3154",
+        "lcb_3626",
+        "lcb_abc357_b",
+        "lcb_abc376_a",
+        "lcb_abc329_a",
+        "lcb_3476",
+        "lcb_abc355_a",
+        "lcb_3817",
+        "lcb_3242",
+        "lcb_3753",
+        "lcb_abc377_b",
+        "lcb_3446",
+        "lcb_2819",
+        "lcb_3324",
+        "lcb_abc310_b",
+        "lcb_abc374_b",
+        "lcb_abc370_b",
+        "lcb_abc357_a",
+        "lcb_3793",
+        "lcb_3230",
+        "lcb_3192",
+        "lcb_3150",
+        "lcb_abc388_c",
+        "lcb_abc353_c",
+        "lcb_2954",
+        "lcb_abc361_b",
+        "lcb_abc396_d",
+        "lcb_abc334_c",
+        "lcb_3354",
+        "lcb_abc339_d",
+        "lcb_abc369_c",
+        "lcb_3337",
+        "lcb_abc336_c",
+        "lcb_abc392_c",
+        "lcb_abc372_d",
+        "lcb_abc301_d",
+        "lcb_3430",
+        "lcb_abc350_d",
+        "lcb_abc365_c",
+        "lcb_abc324_c",
+        "lcb_3517",
+        "lcb_abc377_c",
+        "lcb_2730",
+        "lcb_3297",
+        "lcb_abc310_c",
+        "lcb_abc318_c",
+        "lcb_abc309_c",
+        "lcb_3629",
+        "lcb_3223",
+        "lcb_arc196_a",
+        "lcb_abc373_g",
+        "lcb_abc377_e",
+        "lcb_abc329_f",
+        "lcb_arc185_c",
+        "lcb_3466",
+        "lcb_arc181_d",
+        "lcb_abc337_e",
+        "lcb_abc380_e",
+        "lcb_2757",
+        "lcb_abc380_g",
+        "lcb_3648",
+        "lcb_abc351_d",
+        "lcb_2827",
+        "lcb_abc381_d",
+        "lcb_3725",
+        "lcb_abc397_f",
+        "lcb_3575",
+        "lcb_abc349_e",
+        "lcb_3243",
+        "lcb_3588",
+        "lcb_arc182_a",
+        "lcb_2919",
+        "lcb_arc183_b",
+        "lcb_arc194_e",
+        "lcb_arc196_d",
+        "lcb_3382",
+        "lcb_abc342_e",
+        "lcb_abc314_f"
+      ],
+      "model_pool": [
+        "deepseek-v4-flash",
+        "deepseek-v4-pro"
+      ],
+      "base_model_id": "deepseek-v4-flash",
+      "problem_type": "all",
+      "grouping": {
+        "group_by_difficulty": true,
+        "group_by_type": true,
+        "active_group_ids": [
+          "difficulty_Easy__type_functional",
+          "difficulty_Easy__type_stdin",
+          "difficulty_Hard__type_functional",
+          "difficulty_Hard__type_stdin",
+          "difficulty_Medium__type_functional",
+          "difficulty_Medium__type_stdin"
+        ]
+      },
+      "n_samples": 1,
+      "seed": 42,
+      "max_tokens": 1000000,
+      "initial_tokens": 0,
+      "offline_search_time_s": 13013.864603996277,
+      "offline_tokens": 1099349,
+      "budget_split": {
+        "stage1_budget": 100000,
+        "stage2_budget": 900000,
+        "stage1_share": 0.1
+      },
+      "difficulty_weights": {
+        "Easy": 1,
+        "Medium": 2,
+        "Hard": 3
+      },
+      "problem_assignments": {
+        "lcb_3676": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_1873_D": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_2791": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_abc339_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc398_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_3447": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_3568": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_abc353_b": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc331_b": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc387_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc312_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_3606": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_3154": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_3626": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_abc357_b": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc376_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc329_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_3476": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_abc355_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_3817": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_3242": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_3753": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_abc377_b": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_3446": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_2819": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_3324": {
+          "difficulty": "Easy",
+          "test_type": "functional",
+          "group_id": "difficulty_Easy__type_functional",
+          "effective_group_id": "difficulty_Easy__type_functional"
+        },
+        "lcb_abc310_b": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc374_b": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc370_b": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_abc357_a": {
+          "difficulty": "Easy",
+          "test_type": "stdin",
+          "group_id": "difficulty_Easy__type_stdin",
+          "effective_group_id": "difficulty_Easy__type_stdin"
+        },
+        "lcb_3793": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_3230": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_3192": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_3150": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_abc388_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc353_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_2954": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_abc361_b": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc396_d": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc334_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_3354": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_abc339_d": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc369_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_3337": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_abc336_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc392_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc372_d": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc301_d": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_3430": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_abc350_d": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc365_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc324_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_3517": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_abc377_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_2730": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_3297": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_abc310_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc318_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_abc309_c": {
+          "difficulty": "Medium",
+          "test_type": "stdin",
+          "group_id": "difficulty_Medium__type_stdin",
+          "effective_group_id": "difficulty_Medium__type_stdin"
+        },
+        "lcb_3629": {
+          "difficulty": "Medium",
+          "test_type": "functional",
+          "group_id": "difficulty_Medium__type_functional",
+          "effective_group_id": "difficulty_Medium__type_functional"
+        },
+        "lcb_3223": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_arc196_a": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_abc373_g": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_abc377_e": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_abc329_f": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_arc185_c": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_3466": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_arc181_d": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_abc337_e": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_abc380_e": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_2757": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_abc380_g": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_3648": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_abc351_d": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_2827": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_abc381_d": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_3725": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_abc397_f": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_3575": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_abc349_e": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_3243": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_3588": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_arc182_a": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_2919": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_arc183_b": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_arc194_e": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_arc196_d": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_3382": {
+          "difficulty": "Hard",
+          "test_type": "functional",
+          "group_id": "difficulty_Hard__type_functional",
+          "effective_group_id": "difficulty_Hard__type_functional"
+        },
+        "lcb_abc342_e": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        },
+        "lcb_abc314_f": {
+          "difficulty": "Hard",
+          "test_type": "stdin",
+          "group_id": "difficulty_Hard__type_stdin",
+          "effective_group_id": "difficulty_Hard__type_stdin"
+        }
+      },
+      "phase1": {
+        "models_evaluated": [
+          "deepseek-v4-flash",
+          "deepseek-v4-pro"
+        ],
+        "stage1_tokens_used": 23684,
+        "model_pass_by_group": {
+          "difficulty_Easy__type_functional": {
+            "deepseek-v4-flash": 1.0,
+            "deepseek-v4-pro": 1.0
+          },
+          "difficulty_Easy__type_stdin": {
+            "deepseek-v4-flash": 1.0,
+            "deepseek-v4-pro": 1.0
+          },
+          "difficulty_Medium__type_functional": {
+            "deepseek-v4-flash": 1.0,
+            "deepseek-v4-pro": 1.0
+          },
+          "difficulty_Medium__type_stdin": {
+            "deepseek-v4-flash": 1.0,
+            "deepseek-v4-pro": 1.0
+          },
+          "difficulty_Hard__type_functional": {
+            "deepseek-v4-flash": 0.0,
+            "deepseek-v4-pro": 1.0
+          },
+          "difficulty_Hard__type_stdin": {
+            "deepseek-v4-flash": 1.0,
+            "deepseek-v4-pro": 1.0
+          }
+        },
+        "probe_problem_count_by_group": {
+          "difficulty_Easy__type_functional": 1,
+          "difficulty_Easy__type_stdin": 1,
+          "difficulty_Medium__type_functional": 1,
+          "difficulty_Medium__type_stdin": 1,
+          "difficulty_Hard__type_functional": 1,
+          "difficulty_Hard__type_stdin": 1
+        },
+        "selected_model_by_group": {
+          "difficulty_Easy__type_functional": "deepseek-v4-flash",
+          "difficulty_Easy__type_stdin": "deepseek-v4-flash",
+          "difficulty_Medium__type_functional": "deepseek-v4-flash",
+          "difficulty_Medium__type_stdin": "deepseek-v4-flash",
+          "difficulty_Hard__type_functional": "deepseek-v4-pro",
+          "difficulty_Hard__type_stdin": "deepseek-v4-flash"
+        },
+        "selected_model_by_difficulty": {
+          "Easy": "deepseek-v4-flash",
+          "Medium": "deepseek-v4-flash",
+          "Hard": "mixed"
+        }
+      },
+      "phase2": {
+        "gepa_update_mode": "joint_single_update",
+        "gepa_tokens_total": 1075665,
+        "gepa_avg_tokens_per_eval": 8000,
+        "gepa_target_epochs": 2,
+        "gepa_freeze_scaffold": true,
+        "gepa_opt_targets": [
+          "core_reasoning",
+          "sampling_bundle"
+        ],
+        "gepa_reflect_max_failures": 5,
+        "gepa_reflect_max_successes": 5,
+        "gepa_reflect_leaderboard_size": 3,
+        "gepa_gate_min_extra_solved": 1,
+        "gepa_round_trace_dump": true,
+        "gepa_round_trace_mode": "compact",
+        "gepa_round_trace_full_on_error": true,
+        "by_difficulty": {
+          "Easy": {
+            "model_id": "deepseek-v4-flash",
+            "model_ids": [
+              "deepseek-v4-flash"
+            ],
+            "budget": 162720,
+            "tokens_used": 165746,
+            "pareto_size": 2,
+            "groups": {
+              "difficulty_Easy__type_functional": {
+                "difficulty": "Easy",
+                "test_type": "functional",
+                "model_id": "deepseek-v4-flash",
+                "budget": 81360,
+                "tokens_used": 83848,
+                "pareto_size": 1,
+                "split": {
+                  "seed": 42,
+                  "holdout_ratio": 0.2,
+                  "n_total": 14,
+                  "n_train": 11,
+                  "n_holdout": 3,
+                  "train_problem_ids": [
+                    "lcb_3447",
+                    "lcb_3817",
+                    "lcb_3676",
+                    "lcb_3446",
+                    "lcb_3154",
+                    "lcb_3606",
+                    "lcb_3242",
+                    "lcb_3324",
+                    "lcb_2791",
+                    "lcb_2819",
+                    "lcb_3626"
+                  ],
+                  "holdout_problem_ids": [
+                    "lcb_3568",
+                    "lcb_3753",
+                    "lcb_3476"
+                  ],
+                  "gate_enabled": true
+                }
+              },
+              "difficulty_Easy__type_stdin": {
+                "difficulty": "Easy",
+                "test_type": "stdin",
+                "model_id": "deepseek-v4-flash",
+                "budget": 81360,
+                "tokens_used": 81898,
+                "pareto_size": 1,
+                "split": {
+                  "seed": 545,
+                  "holdout_ratio": 0.2,
+                  "n_total": 16,
+                  "n_train": 13,
+                  "n_holdout": 3,
+                  "train_problem_ids": [
+                    "lcb_abc377_b",
+                    "lcb_abc339_a",
+                    "lcb_abc312_a",
+                    "lcb_abc357_b",
+                    "lcb_abc310_b",
+                    "lcb_abc355_a",
+                    "lcb_abc329_a",
+                    "lcb_1873_D",
+                    "lcb_abc376_a",
+                    "lcb_abc387_a",
+                    "lcb_abc374_b",
+                    "lcb_abc370_b",
+                    "lcb_abc353_b"
+                  ],
+                  "holdout_problem_ids": [
+                    "lcb_abc357_a",
+                    "lcb_abc331_b",
+                    "lcb_abc398_a"
+                  ],
+                  "gate_enabled": true
+                }
+              }
+            }
+          },
+          "Medium": {
+            "model_id": "deepseek-v4-flash",
+            "model_ids": [
+              "deepseek-v4-flash"
+            ],
+            "budget": 325438,
+            "tokens_used": 340964,
+            "pareto_size": 2,
+            "groups": {
+              "difficulty_Medium__type_functional": {
+                "difficulty": "Medium",
+                "test_type": "functional",
+                "model_id": "deepseek-v4-flash",
+                "budget": 162719,
+                "tokens_used": 176922,
+                "pareto_size": 1,
+                "split": {
+                  "seed": 11024,
+                  "holdout_ratio": 0.2,
+                  "n_total": 12,
+                  "n_train": 10,
+                  "n_holdout": 2,
+                  "train_problem_ids": [
+                    "lcb_2954",
+                    "lcb_3354",
+                    "lcb_3230",
+                    "lcb_3517",
+                    "lcb_2730",
+                    "lcb_3337",
+                    "lcb_3192",
+                    "lcb_3793",
+                    "lcb_3629",
+                    "lcb_3150"
+                  ],
+                  "holdout_problem_ids": [
+                    "lcb_3430",
+                    "lcb_3297"
+                  ],
+                  "gate_enabled": true
+                }
+              },
+              "difficulty_Medium__type_stdin": {
+                "difficulty": "Medium",
+                "test_type": "stdin",
+                "model_id": "deepseek-v4-flash",
+                "budget": 162719,
+                "tokens_used": 164042,
+                "pareto_size": 1,
+                "split": {
+                  "seed": 11527,
+                  "holdout_ratio": 0.2,
+                  "n_total": 18,
+                  "n_train": 14,
+                  "n_holdout": 4,
+                  "train_problem_ids": [
+                    "lcb_abc301_d",
+                    "lcb_abc339_d",
+                    "lcb_abc396_d",
+                    "lcb_abc318_c",
+                    "lcb_abc310_c",
+                    "lcb_abc336_c",
+                    "lcb_abc377_c",
+                    "lcb_abc334_c",
+                    "lcb_abc369_c",
+                    "lcb_abc324_c",
+                    "lcb_abc392_c",
+                    "lcb_abc309_c",
+                    "lcb_abc361_b",
+                    "lcb_abc350_d"
+                  ],
+                  "holdout_problem_ids": [
+                    "lcb_abc372_d",
+                    "lcb_abc388_c",
+                    "lcb_abc365_c",
+                    "lcb_abc353_c"
+                  ],
+                  "gate_enabled": true
+                }
+              }
+            }
+          },
+          "Hard": {
+            "model_id": "mixed",
+            "model_ids": [
+              "deepseek-v4-flash",
+              "deepseek-v4-pro"
+            ],
+            "budget": 488158,
+            "tokens_used": 568955,
+            "pareto_size": 2,
+            "groups": {
+              "difficulty_Hard__type_functional": {
+                "difficulty": "Hard",
+                "test_type": "functional",
+                "model_id": "deepseek-v4-pro",
+                "budget": 244079,
+                "tokens_used": 277824,
+                "pareto_size": 1,
+                "split": {
+                  "seed": 22006,
+                  "holdout_ratio": 0.2,
+                  "n_total": 11,
+                  "n_train": 9,
+                  "n_holdout": 2,
+                  "train_problem_ids": [
+                    "lcb_2919",
+                    "lcb_3588",
+                    "lcb_2757",
+                    "lcb_3575",
+                    "lcb_3243",
+                    "lcb_3725",
+                    "lcb_3648",
+                    "lcb_2827",
+                    "lcb_3466"
+                  ],
+                  "holdout_problem_ids": [
+                    "lcb_3223",
+                    "lcb_3382"
+                  ],
+                  "gate_enabled": true
+                }
+              },
+              "difficulty_Hard__type_stdin": {
+                "difficulty": "Hard",
+                "test_type": "stdin",
+                "model_id": "deepseek-v4-flash",
+                "budget": 244079,
+                "tokens_used": 291131,
+                "pareto_size": 1,
+                "split": {
+                  "seed": 22509,
+                  "holdout_ratio": 0.2,
+                  "n_total": 19,
+                  "n_train": 15,
+                  "n_holdout": 4,
+                  "train_problem_ids": [
+                    "lcb_arc185_c",
+                    "lcb_abc351_d",
+                    "lcb_abc397_f",
+                    "lcb_arc181_d",
+                    "lcb_arc194_e",
+                    "lcb_abc380_e",
+                    "lcb_abc377_e",
+                    "lcb_arc183_b",
+                    "lcb_abc337_e",
+                    "lcb_abc342_e",
+                    "lcb_abc329_f",
+                    "lcb_arc196_d",
+                    "lcb_abc380_g",
+                    "lcb_arc196_a",
+                    "lcb_arc182_a"
+                  ],
+                  "holdout_problem_ids": [
+                    "lcb_abc349_e",
+                    "lcb_abc314_f",
+                    "lcb_abc373_g",
+                    "lcb_abc381_d"
+                  ],
+                  "gate_enabled": true
+                }
+              }
+            }
+          }
+        },
+        "by_group": {
+          "difficulty_Easy__type_functional": {
+            "difficulty": "Easy",
+            "test_type": "functional",
+            "model_id": "deepseek-v4-flash",
+            "budget": 81360,
+            "tokens_used": 83848,
+            "pareto_size": 1,
+            "split": {
+              "seed": 42,
+              "holdout_ratio": 0.2,
+              "n_total": 14,
+              "n_train": 11,
+              "n_holdout": 3,
+              "train_problem_ids": [
+                "lcb_3447",
+                "lcb_3817",
+                "lcb_3676",
+                "lcb_3446",
+                "lcb_3154",
+                "lcb_3606",
+                "lcb_3242",
+                "lcb_3324",
+                "lcb_2791",
+                "lcb_2819",
+                "lcb_3626"
+              ],
+              "holdout_problem_ids": [
+                "lcb_3568",
+                "lcb_3753",
+                "lcb_3476"
+              ],
+              "gate_enabled": true
+            }
+          },
+          "difficulty_Easy__type_stdin": {
+            "difficulty": "Easy",
+            "test_type": "stdin",
+            "model_id": "deepseek-v4-flash",
+            "budget": 81360,
+            "tokens_used": 81898,
+            "pareto_size": 1,
+            "split": {
+              "seed": 545,
+              "holdout_ratio": 0.2,
+              "n_total": 16,
+              "n_train": 13,
+              "n_holdout": 3,
+              "train_problem_ids": [
+                "lcb_abc377_b",
+                "lcb_abc339_a",
+                "lcb_abc312_a",
+                "lcb_abc357_b",
+                "lcb_abc310_b",
+                "lcb_abc355_a",
+                "lcb_abc329_a",
+                "lcb_1873_D",
+                "lcb_abc376_a",
+                "lcb_abc387_a",
+                "lcb_abc374_b",
+                "lcb_abc370_b",
+                "lcb_abc353_b"
+              ],
+              "holdout_problem_ids": [
+                "lcb_abc357_a",
+                "lcb_abc331_b",
+                "lcb_abc398_a"
+              ],
+              "gate_enabled": true
+            }
+          },
+          "difficulty_Medium__type_functional": {
+            "difficulty": "Medium",
+            "test_type": "functional",
+            "model_id": "deepseek-v4-flash",
+            "budget": 162719,
+            "tokens_used": 176922,
+            "pareto_size": 1,
+            "split": {
+              "seed": 11024,
+              "holdout_ratio": 0.2,
+              "n_total": 12,
+              "n_train": 10,
+              "n_holdout": 2,
+              "train_problem_ids": [
+                "lcb_2954",
+                "lcb_3354",
+                "lcb_3230",
+                "lcb_3517",
+                "lcb_2730",
+                "lcb_3337",
+                "lcb_3192",
+                "lcb_3793",
+                "lcb_3629",
+                "lcb_3150"
+              ],
+              "holdout_problem_ids": [
+                "lcb_3430",
+                "lcb_3297"
+              ],
+              "gate_enabled": true
+            }
+          },
+          "difficulty_Medium__type_stdin": {
+            "difficulty": "Medium",
+            "test_type": "stdin",
+            "model_id": "deepseek-v4-flash",
+            "budget": 162719,
+            "tokens_used": 164042,
+            "pareto_size": 1,
+            "split": {
+              "seed": 11527,
+              "holdout_ratio": 0.2,
+              "n_total": 18,
+              "n_train": 14,
+              "n_holdout": 4,
+              "train_problem_ids": [
+                "lcb_abc301_d",
+                "lcb_abc339_d",
+                "lcb_abc396_d",
+                "lcb_abc318_c",
+                "lcb_abc310_c",
+                "lcb_abc336_c",
+                "lcb_abc377_c",
+                "lcb_abc334_c",
+                "lcb_abc369_c",
+                "lcb_abc324_c",
+                "lcb_abc392_c",
+                "lcb_abc309_c",
+                "lcb_abc361_b",
+                "lcb_abc350_d"
+              ],
+              "holdout_problem_ids": [
+                "lcb_abc372_d",
+                "lcb_abc388_c",
+                "lcb_abc365_c",
+                "lcb_abc353_c"
+              ],
+              "gate_enabled": true
+            }
+          },
+          "difficulty_Hard__type_functional": {
+            "difficulty": "Hard",
+            "test_type": "functional",
+            "model_id": "deepseek-v4-pro",
+            "budget": 244079,
+            "tokens_used": 277824,
+            "pareto_size": 1,
+            "split": {
+              "seed": 22006,
+              "holdout_ratio": 0.2,
+              "n_total": 11,
+              "n_train": 9,
+              "n_holdout": 2,
+              "train_problem_ids": [
+                "lcb_2919",
+                "lcb_3588",
+                "lcb_2757",
+                "lcb_3575",
+                "lcb_3243",
+                "lcb_3725",
+                "lcb_3648",
+                "lcb_2827",
+                "lcb_3466"
+              ],
+              "holdout_problem_ids": [
+                "lcb_3223",
+                "lcb_3382"
+              ],
+              "gate_enabled": true
+            }
+          },
+          "difficulty_Hard__type_stdin": {
+            "difficulty": "Hard",
+            "test_type": "stdin",
+            "model_id": "deepseek-v4-flash",
+            "budget": 244079,
+            "tokens_used": 291131,
+            "pareto_size": 1,
+            "split": {
+              "seed": 22509,
+              "holdout_ratio": 0.2,
+              "n_total": 19,
+              "n_train": 15,
+              "n_holdout": 4,
+              "train_problem_ids": [
+                "lcb_arc185_c",
+                "lcb_abc351_d",
+                "lcb_abc397_f",
+                "lcb_arc181_d",
+                "lcb_arc194_e",
+                "lcb_abc380_e",
+                "lcb_abc377_e",
+                "lcb_arc183_b",
+                "lcb_abc337_e",
+                "lcb_abc342_e",
+                "lcb_abc329_f",
+                "lcb_arc196_d",
+                "lcb_abc380_g",
+                "lcb_arc196_a",
+                "lcb_arc182_a"
+              ],
+              "holdout_problem_ids": [
+                "lcb_abc349_e",
+                "lcb_abc314_f",
+                "lcb_abc373_g",
+                "lcb_abc381_d"
+              ],
+              "gate_enabled": true
+            }
+          }
+        }
+      },
+      "pareto_sizes_by_difficulty": {
+        "Easy": 2,
+        "Medium": 2,
+        "Hard": 2
+      },
+      "pareto_sizes_by_group": {
+        "difficulty_Easy__type_functional": 1,
+        "difficulty_Easy__type_stdin": 1,
+        "difficulty_Medium__type_functional": 1,
+        "difficulty_Medium__type_stdin": 1,
+        "difficulty_Hard__type_functional": 1,
+        "difficulty_Hard__type_stdin": 1
+      },
+      "router": {
+        "version": "v2",
+        "selection": "alpha",
+        "k": 5,
+        "tau": 0.3,
+        "alpha_easy": 0.2,
+        "alpha_medium": 0.5,
+        "alpha_hard": 0.8,
+        "method_counts": {
+          "group_specific": 90
+        },
+        "group_counts_top10": {
+          "difficulty_Medium__type_stdin": 19,
+          "difficulty_Hard__type_stdin": 19,
+          "difficulty_Easy__type_stdin": 18,
+          "difficulty_Easy__type_functional": 12,
+          "difficulty_Medium__type_functional": 11,
+          "difficulty_Hard__type_functional": 11
+        },
+        "mean_confidence": 1.0
+      },
+      "online_sampling_override": null,
+      "online_template_override": null,
+      "online_strategy_override": null,
+      "online_instruction_prefix_override": null
+    },
+    "online_time_s": 6697.411000490189,
+    "online_tokens": 3010080,
+    "online_calls": 90,
+    "mean_pass_at_1": 0.6222222222222222,
+    "mean_pass_at_5": 0.6222222222222222,
+    "mean_pass_at_10": 0.6222222222222222,
+    "mean_avg_at_8": 0.6222222222222222,
+    "test_results": [
+      {
+        "problem_id": "lcb_abc338_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2730,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3484",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2720,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc321_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2230,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc313_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1860,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc375_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 3440,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc399_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 4200,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc381_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 3430,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_2800",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2130,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_2892",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 3670,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc322_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1970,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc362_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2360,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3426",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2650,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc329_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2150,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc368_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 5740,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3553",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2450,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_2844",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2510,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc369_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 15730,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc318_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 3880,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc379_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1980,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3252",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 3430,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc333_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 4220,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3747",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1650,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc389_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1540,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc307_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2810,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3811",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1960,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3799",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 4000,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc358_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1510,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc383_a",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 4770,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3408",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 1540,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_2917",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip58416027",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 3150,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc376_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 18660,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc367_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 23560,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc346_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 26830,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc380_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 9890,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc384_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 48740,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3634",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 6040,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_2883",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 6760,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc355_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 9140,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc364_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 66180,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc373_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2540,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc383_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 4340,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3462",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 38640,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3451",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 2530,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc377_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 11480,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc311_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 55410,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc374_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 18240,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_1883_C",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 23170,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc363_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 16870,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc327_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 4660,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_2979",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 5350,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc359_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 66650,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc315_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 56640,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_2786",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 2400,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc381_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 10190,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc312_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 5960,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3195",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 4220,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3329",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 5340,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3475",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 18170,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3699",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 28520,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_2887",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 2690,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc375_e",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 25370,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc369_e",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 67960,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_arc190_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 69080,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3638",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 203700,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3682",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 27900,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3700",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 205270,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3770",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 205500,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc371_g",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 67410,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc394_f",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 66440,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc308_f",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 6130,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_2921",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 126660,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc351_e",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 18080,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_1899_B",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 10980,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3560",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 54430,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc310_f",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 18050,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_arc181_c",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 39320,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc340_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 4770,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc321_e",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 51110,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc329_e",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 40520,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc366_f",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 53720,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc325_d",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 21140,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc357_e",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 26970,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_3454",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 39240,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3784",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 206390,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_arc194_b",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 66040,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_2849",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 161850,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3364",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 165210,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_3411",
+        "config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-pro__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 131790,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      },
+      {
+        "problem_id": "lcb_abc397_e",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 1.0,
+        "n_passed": 10,
+        "n_total": 10,
+        "tokens": 63860,
+        "calls": 1,
+        "pass_at_5": 1.0,
+        "pass_at_10": 1.0,
+        "avg_at_8": 1.0
+      },
+      {
+        "problem_id": "lcb_abc372_f",
+        "config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "effective_config_id": "deepseek-v4-flash__gepa__single_pass__t0.0_p0.75_f0.0__ip5a1a5f4a",
+        "pass_at_1": 0.0,
+        "n_passed": 0,
+        "n_total": 10,
+        "tokens": 66970,
+        "calls": 1,
+        "pass_at_5": 0.0,
+        "pass_at_10": 0.0,
+        "avg_at_8": 0.0
+      }
+    ]
+  },
+  "_meta": {
+    "evaluation_mode": "single-model LiveCodeBench (single-model)",
+    "is_two_model": false,
+    "small_model_id": "deepseek-v4-pro",
+    "large_model_id": null,
+    "max_tokens": 1000000,
+    "n_train": 90,
+    "n_test": 90,
+    "train_version": "random30",
+    "test_version": "random30",
+    "problem_format": "all",
+    "n_samples_online": 10,
+    "seed": 42,
+    "cost_normalization": "none",
+    "large_model_cost_multiplier": 1.0,
+    "price_ratio_meta": null
+  }
+}

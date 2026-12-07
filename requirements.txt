@@ -1,0 +1,38 @@
+# Python 3.10 or later
+
+# Core
+datasets>=2.14
+huggingface_hub>=0.20
+transformers>=4.36
+torch>=2.1
+accelerate>=0.25
+pynvml>=11.0
+
+# Router / search
+scikit-learn>=1.3
+xgboost>=2.0
+numpy>=1.24
+pandas>=1.5
+scipy>=1.11.0
+matplotlib>=3.7
+sentence-transformers>=2.2
+
+# API clients
+openai>=1.0
+
+# Multi-objective search
+pymoo>=0.6.0
+
+# COMPAS phase-2 search engine dependency (see src/third_party/gepa/)
+litellm>=1.64.0
+
+# SWE-bench Verified-mini agent harness (SWE-bench Verified-mini)
+mini-swe-agent>=1.0
+swebench>=4.0.0
+
+# Testing
+pytest>=8.0
+
+# PromiseTune baseline (official impl, vendored under src/third_party/promisetune)
+lingam>=1.8
+causal-learn>=0.1.3

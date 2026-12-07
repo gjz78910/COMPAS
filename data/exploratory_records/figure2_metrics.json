@@ -1,0 +1,250 @@
+{
+  "study": {
+    "dataset": "LiveCodeBench",
+    "note": "All non-test release/split tags merged; releases are cumulative.",
+    "n_samples": 1,
+    "n_problems": 880,
+    "excluded_primary_test_problems": 175,
+    "models": {
+      "deepseek-v3": 8583,
+      "deepseek-v3.2": 118965
+    }
+  },
+  "observation_1": {
+    "values": [
+      0.5272727272727272,
+      0.6431818181818182,
+      0.6488636363636363,
+      0.7215909090909091
+    ],
+    "cis": [
+      [
+        0.49318181818181817,
+        0.5602272727272727
+      ],
+      [
+        0.6113636363636363,
+        0.6761363636363636
+      ],
+      [
+        0.6170454545454546,
+        0.6806818181818182
+      ],
+      [
+        0.6909090909090909,
+        0.7511363636363636
+      ]
+    ],
+    "n_matched_problems": 880,
+    "resources": [
+      {
+        "n_evaluations": 880,
+        "mean_input_tokens": 582.0909090909091,
+        "mean_output_tokens": 375.1397727272727,
+        "mean_total_tokens": 957.2306818181818,
+        "mean_time_s": 14.393231619217179
+      },
+      {
+        "n_evaluations": 880,
+        "mean_input_tokens": 630.3329545454545,
+        "mean_output_tokens": 342.7568181818182,
+        "mean_total_tokens": 973.0897727272727,
+        "mean_time_s": 8.170264962044628
+      },
+      {
+        "n_evaluations": 880,
+        "mean_input_tokens": 1581.7670454545455,
+        "mean_output_tokens": 594.3920454545455,
+        "mean_total_tokens": 2176.159090909091,
+        "mean_time_s": 15.217715920643373
+      },
+      {
+        "n_evaluations": 880,
+        "mean_input_tokens": 1001.9181818181818,
+        "mean_output_tokens": 531.1227272727273,
+        "mean_total_tokens": 1533.040909090909,
+        "mean_time_s": 23.33715853609822
+      }
+    ]
+  },
+  "observation_2": {
+    "deepseek-v3": {
+      "before": 0.7625570776255708,
+      "after": 0.771689497716895,
+      "before_ci": [
+        0.7077625570776256,
+        0.817351598173516
+      ],
+      "after_ci": [
+        0.7168949771689498,
+        0.8264840182648402
+      ],
+      "n": 219,
+      "resources": {
+        "before": {
+          "n_evaluations": 219,
+          "mean_input_tokens": 609.675799086758,
+          "mean_output_tokens": 403.25570776255705,
+          "mean_total_tokens": 1012.931506849315,
+          "mean_time_s": 73.83454830570308
+        },
+        "after": {
+          "n_evaluations": 219,
+          "mean_input_tokens": 647.8127853881278,
+          "mean_output_tokens": 381.1232876712329,
+          "mean_total_tokens": 1028.9360730593608,
+          "mean_time_s": 100.37895664885708
+        }
+      }
+    },
+    "deepseek-v3.2": {
+      "before": 0.7397260273972602,
+      "after": 0.7214611872146118,
+      "before_ci": [
+        0.680365296803653,
+        0.7990867579908676
+      ],
+      "after_ci": [
+        0.6621004566210046,
+        0.7808219178082192
+      ],
+      "n": 219,
+      "resources": {
+        "before": {
+          "n_evaluations": 219,
+          "mean_input_tokens": 622.703196347032,
+          "mean_output_tokens": 301.1232876712329,
+          "mean_total_tokens": 923.8264840182649,
+          "mean_time_s": 7.719558194347712
+        },
+        "after": {
+          "n_evaluations": 219,
+          "mean_input_tokens": 631.6712328767123,
+          "mean_output_tokens": 273.87214611872145,
+          "mean_total_tokens": 905.5433789954338,
+          "mean_time_s": 19.817354234930587
+        }
+      }
+    }
+  },
+  "observation_3": {
+    "values": {
+      "default": 0.5407736293180098,
+      "global": 0.5344922489533848,
+      "group_specific": 0.6242351716227864
+    },
+    "cis": {
+      "default": [
+        0.5274611615190276,
+        0.5542638721921596
+      ],
+      "global": [
+        0.5124499302112955,
+        0.5562317534083632
+      ],
+      "group_specific": [
+        0.5965194543425837,
+        0.6511671640783079
+      ]
+    },
+    "default_config": [
+      "zero_shot",
+      "single_pass",
+      0.0,
+      0.75,
+      0.0
+    ],
+    "global_config": [
+      "gepa",
+      "single_pass",
+      0.1,
+      0.75,
+      -0.1
+    ],
+    "group_configs": {
+      "Easy": [
+        "gepa",
+        "single_pass",
+        0.1,
+        0.95,
+        0.1
+      ],
+      "Medium": [
+        "gepa",
+        "single_pass",
+        0.2,
+        0.75,
+        0.0
+      ],
+      "Hard": [
+        "self_planning",
+        "single_pass",
+        0.0,
+        0.95,
+        0.0
+      ]
+    },
+    "by_group": {
+      "default": {
+        "Easy": 0.9382022471910112,
+        "Medium": 0.4835076427996782,
+        "Hard": 0.20061099796334012
+      },
+      "global": {
+        "Easy": 0.8973660308810173,
+        "Medium": 0.4780405405405405,
+        "Hard": 0.22807017543859648
+      },
+      "group_specific": {
+        "Easy": 0.9896907216494846,
+        "Medium": 0.5422740524781341,
+        "Hard": 0.34074074074074073
+      }
+    },
+    "resources": {
+      "default": {
+        "n_evaluations": 3293,
+        "mean_input_tokens": 582.6037048284239,
+        "mean_output_tokens": 417.3182508351048,
+        "mean_total_tokens": 999.9219556635287,
+        "mean_time_s": 10.83726558119122
+      },
+      "global": {
+        "n_evaluations": 1978,
+        "mean_input_tokens": 607.5394337714863,
+        "mean_output_tokens": 220.6835187057634,
+        "mean_total_tokens": 828.2229524772497,
+        "mean_time_s": 5.590082966039829
+      },
+      "group_specific": {
+        "n_evaluations": 710,
+        "mean_input_tokens": 642.9760563380281,
+        "mean_output_tokens": 752.6323943661972,
+        "mean_total_tokens": 1395.6084507042253,
+        "mean_time_s": 15.812845737161771
+      }
+    }
+  },
+  "quantitative_strengths": {
+    "observation_1": {
+      "method": "mean absolute two-factor interaction contrast",
+      "formula": "mean(abs((a1-b1)-(a0-b0)))",
+      "value": 0.15900527505651846,
+      "n_contrasts": 1327
+    },
+    "observation_2": {
+      "method": "mean absolute two-factor interaction contrast",
+      "formula": "mean(abs((a1-b1)-(a0-b0)))",
+      "value": 0.1917808219178082,
+      "n_contrasts": 219
+    },
+    "observation_3": {
+      "method": "mean absolute two-factor interaction contrast",
+      "formula": "mean(abs((a1-b1)-(a0-b0)))",
+      "value": 0.08628116406283275,
+      "n_contrasts": 2223,
+      "n_configurations": 39,
+      "minimum_records_per_configuration_group": 50
+    }
+  }
+}

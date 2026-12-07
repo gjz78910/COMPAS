@@ -1,0 +1,129 @@
+{
+  "description": "Exact configurations and outcomes used by the supplementary case studies. Each row names its raw-result source and is checked by scripts.verify_case_studies.",
+  "cases": [
+    {
+      "id": "lcb_3776_success",
+      "benchmark": "LiveCodeBench v6-only",
+      "task_id": "lcb_3776",
+      "rows": [
+        {
+          "method": "Default",
+          "source": "data/raw_results/lcb_v6_seed42_default.json",
+          "node": "compas",
+          "model": "deepseek-v4-pro",
+          "config_id": "deepseek-v4-pro__zero_shot__single_pass__t0.0_p0.55_f0.0",
+          "passed": "0/10",
+          "workload_tokens": 106060
+        },
+        {
+          "method": "RouteLLM",
+          "source": "data/raw_results/lcb_primary_raw_budget_routellm.json",
+          "node": "",
+          "model": "deepseek-v4-flash",
+          "config_id": "deepseek-v4-flash__T1__S1__H1",
+          "passed": "0/10",
+          "workload_tokens": 129490
+        },
+        {
+          "method": "EcoTune",
+          "source": "data/raw_results/lcb_v6_seed42_ecotune.json",
+          "node": "ecotune",
+          "model": "deepseek-v4-pro",
+          "config_id": "deepseek-v4-pro__few_shot__self_reflection__t0.3_p0.15_f0.5",
+          "passed": "0/10",
+          "workload_tokens": 270128
+        },
+        {
+          "method": "PromiseTune",
+          "source": "data/raw_results/lcb_v6_seed42_promisetune.json",
+          "node": "promisetune",
+          "model": "deepseek-v4-pro",
+          "config_id": "deepseek-v4-pro__chain_of_thought__single_pass__t0.0_p0.95_f0.0",
+          "passed": "0/10",
+          "workload_tokens": 158490
+        },
+        {
+          "method": "COMPAS",
+          "source": "data/raw_results/lcb_v6_seed42_compas.json",
+          "node": "compas",
+          "model": "deepseek-v4-flash",
+          "config_id": "deepseek-v4-flash__gepa__single_pass__t0.1_p0.75_f0.1__ip1ff28bfe",
+          "passed": "10/10",
+          "workload_tokens": 137969
+        }
+      ]
+    },
+    {
+      "id": "sphinx_8548_success",
+      "benchmark": "SWE-bench Verified-mini",
+      "task_id": "sphinx-doc__sphinx-8548",
+      "rows": [
+        {
+          "method": "Default",
+          "source": "data/raw_results/swebench_verified_mini_seed123_default.json",
+          "node": "methods.DefaultReplay",
+          "model": "deepseek-v4-pro",
+          "config_id": "deepseek-v4-pro__zero_shot__single_pass__t1.0_p1.0_f0.0",
+          "passed": "0/1"
+        },
+        {
+          "method": "RouteLLM",
+          "source": "data/raw_results/swebench_verified_mini_seed123_routellm.json",
+          "node": "methods.RouteLLM",
+          "model": "deepseek-v4-flash",
+          "config_id": "deepseek-v4-flash__zero_shot__single_pass__t1.0_p1.0_f0.0",
+          "passed": "0/1"
+        },
+        {
+          "method": "EcoTune",
+          "source": "data/raw_results/swebench_verified_mini_seed123_ecotune.json",
+          "node": "methods.EcoTune",
+          "model": "deepseek-v4-pro",
+          "config_id": "deepseek-v4-pro__targeted-patch__single_pass__t1.0_p1.0_f0.0__ipdac8351b",
+          "passed": "0/1"
+        },
+        {
+          "method": "PromiseTune",
+          "source": "data/raw_results/swebench_verified_mini_seed123_promisetune.json",
+          "node": "methods.PromiseTune",
+          "model": "deepseek-v4-pro",
+          "config_id": "deepseek-v4-pro__minimal-diff__single_pass__t0.6_p0.15_f0.5__ip7bbaae40",
+          "passed": "0/1"
+        },
+        {
+          "method": "COMPAS",
+          "source": "data/raw_results/swebench_verified_mini_seed123_compas.json",
+          "node": "",
+          "model": "deepseek-v4-pro",
+          "config_id": "deepseek-v4-pro__gepa__single_pass__t0.1_p0.35_f0.0__ipd6cd2baf",
+          "instruction_source": "data/prompts/swe_compas_hard.txt",
+          "passed": "1/1"
+        }
+      ]
+    },
+    {
+      "id": "lcb_3753_devstral_loss",
+      "benchmark": "LiveCodeBench Devstral",
+      "task_id": "lcb_3753",
+      "rows": [
+        {
+          "method": "EcoTune",
+          "source": "data/raw_results/lcb_devstral_seed42_ecotune.json",
+          "node": "ecotune",
+          "model": "devstral-large",
+          "config_id": "devstral-large__chain_of_thought__self_reflection__t0.4_p0.75_f0.1",
+          "passed": "10/10"
+        },
+        {
+          "method": "COMPAS",
+          "source": "data/raw_results/lcb_devstral_seed42_compas.json",
+          "node": "compas",
+          "model": "devstral-small",
+          "config_id": "devstral-small__gepa__single_pass__t0.0_p0.35_f0.0__ipdfce1956",
+          "instruction_source": "data/prompts/devstral_compas_easy_functional.txt",
+          "passed": "0/10"
+        }
+      ]
+    }
+  ]
+}

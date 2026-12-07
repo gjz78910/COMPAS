@@ -1,0 +1,8 @@
+control,pass_pct
+joint_2m,49.1
+config_only_1m,48.2
+prompt_only_1m,49.7
+joint_no_probe_1m,40.3
+interface_only,47.4
+fixed_flash,52.6
+fixed_pro,42.3
