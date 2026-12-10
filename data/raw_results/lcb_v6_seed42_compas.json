@@ -6267,8 +6267,8 @@
           "core_reasoning",
           "sampling_bundle"
         ],
-        "gepa_reflect_max_failures": 5,
-        "gepa_reflect_max_successes": 5,
+        "gepa_reflect_max_failures": 10,
+        "gepa_reflect_max_successes": 10,
         "gepa_reflect_leaderboard_size": 3,
         "gepa_gate_min_extra_solved": 1,
         "gepa_round_trace_dump": true,

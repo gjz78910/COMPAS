@@ -51,7 +51,7 @@ python -m scripts.run_lcb_experiments \
     --train-version release_v5 --test-version v6 --problem-type all \
     --n-train 880 --n-test 175 --max-tokens 1000000 --seed 42 \
     --n-samples 1 --n-samples-online 10 --model-probe-budget-ratio 0.1 \
-    --phase2-reflect-max-failures 5 --phase2-reflect-max-successes 5 \
+    --phase2-reflect-max-failures 10 --phase2-reflect-max-successes 10 \
     --skip-promisetune --skip-ecotune --skip-routellm \
     --output-dir results/lcb_compas
 
