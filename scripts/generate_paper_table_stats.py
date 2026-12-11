@@ -307,7 +307,7 @@ def build_paper_table_stats(manifest: dict) -> dict:
             "single_seed_runtime_ci": "not reported because an interval requires repeated runtime observations",
             "five_seed_pass_uncertainty": "sample SD over five independent seed aggregates",
             "five_seed_resources": "total API cost and wall-clock time summed over five independent seed runs",
-            "rank": "Scott-Knott ESD using R ScottKnottESD with version=np only over five independent v6-only seed aggregates; package groups are ordered by observed group mean so rank 1 is best; lower cost and time are negated before ranking",
+            "rank": "Parametric Scott-Knott ESD using R package ScottKnottESD 2.0.3 over five independently seeded v6-only runs; package groups are ordered by observed group mean so rank 1 is best; lower cost and time are negated before ranking",
             "input_token_fraction": INPUT_TOKEN_FRACTION,
         },
         "main_seed": {

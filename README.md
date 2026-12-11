@@ -15,7 +15,7 @@ Rscript -e "stopifnot(as.character(packageVersion('ScottKnottESD')) == '2.0.3')"
 python -m scripts.verify_artifact
 ```
 
-The verifier checks the task IDs and sample counts, rebuilds the published statistics, and validates the release checksums. To inspect a particular result, run the corresponding command below.
+The verifier checks the task IDs and sample counts, rebuilds the published statistics, and validates the release checksums. For the five-seed rankings, it uses the parametric Scott–Knott ESD test in version 2.0.3. To inspect a particular result, run the corresponding command below.
 
 | Result in the paper | Command |
 |---|---|

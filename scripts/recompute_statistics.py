@@ -152,7 +152,7 @@ def wilcoxon_signed(
 def run_scott_knott(
     method_values: dict[str, np.ndarray],
 ) -> list[tuple[str, int, float]]:
-    """Rank methods with R's ``ScottKnottESD::sk_esd(version="np")``.
+    """Rank methods with ``ScottKnottESD::sk_esd`` from R package version 2.0.3.
 
     Returns ``(method, rank, mean)`` with rank 1 assigned to the highest group.
     The package's group labels are normalized by group mean because the numeric
@@ -187,6 +187,12 @@ def run_scott_knott(
             "statistical-reproduction setup"
         ) from exc
 
+    package_version = str(ro.r["as.character"](ro.r["packageVersion"]("ScottKnottESD"))[0])
+    if package_version != "2.0.3":
+        raise RuntimeError(
+            f"The published ranks require ScottKnottESD 2.0.3 (found {package_version})."
+        )
+
     unique_values: dict[str, np.ndarray] = {}
     representative: dict[str, str] = {}
     for name, values in method_values.items():
@@ -209,7 +215,7 @@ def run_scott_knott(
         safe_name: FloatVector(np.asarray(unique_values[name], dtype=float))
         for safe_name, name in safe_names.items()
     })
-    result = sk_package.sk_esd(r_frame, version="np")
+    result = sk_package.sk_esd(r_frame)
     group_vector = result.rx2("groups")
     raw_groups = [int(value) for value in group_vector]
     returned_names = [str(value) for value in group_vector.names]
@@ -258,7 +264,7 @@ def print_sk_table(title: str, rows: list[tuple[str, int, float]], metric: str) 
     for name, rank, mean in rows:
         print(f"  {name:<30} {rank:>5}  {mean:>16.5f}")
     print("\n  Rank 1 = best group. Same rank = not statistically distinct")
-    print('  (R ScottKnottESD package, non-parametric version="np").')
+    print('  (R package ScottKnottESD 2.0.3, parametric ESD).')
 
 
 def pairwise_report(
