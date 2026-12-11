@@ -5,6 +5,7 @@ import contextlib
 import io
 import json
 import re
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 from scripts.recompute_statistics import recompute_experiment
@@ -41,11 +42,16 @@ def _table_text(tex: str, label: str) -> str:
     raise ValueError(f"supplement is missing {label}")
 
 
-def _pvalue(cell: str) -> float:
-    match = re.search(r"(?:<0\.0001|[01]\.\d{4})", cell)
+def _matches_pvalue(cell: str, probability: float) -> bool:
+    # Compare at the precision printed in the table, including threshold notation.
+    match = re.search(r"(?P<bound><)?(?P<value>[01]\.(?:\d{4}|\d{2}))(?!\d)", cell)
     if not match:
         raise ValueError(f"no p-value in supplement cell: {cell}")
-    return 0.0 if match.group() == "<0.0001" else float(match.group())
+    displayed = Decimal(match["value"])
+    reported = Decimal(str(probability))
+    if match["bound"]:
+        return displayed in (Decimal("0.0001"), Decimal("0.01")) and reported < displayed
+    return reported.quantize(displayed, rounding=ROUND_HALF_UP) == displayed
 
 
 def _table_rows(tex: str, label: str) -> list[str]:
@@ -71,8 +77,10 @@ def _verify_block(tex: str, label: str, width: int, blocks: list[list[dict]]) ->
         start = (column + 1) * width - 3
         for row, record in zip(rows, expected):
             delta, effect, probability = row[start:start + 3]
-            observed = (_statistics_cell(delta), _statistics_cell(effect), _pvalue(probability))
-            target = (round(100 * record["diff"], 1), record["a12"], record["wilcoxon_p"])
+            observed = (_statistics_cell(delta), _statistics_cell(effect))
+            target = (round(100 * record["diff"], 1), record["a12"])
+            if not _matches_pvalue(probability, record["wilcoxon_p"]):
+                raise ValueError(f"{label} / {record['method']}: incorrect p-value {probability}")
             if observed != target:
                 raise ValueError(f"{label} / {record['method']}: {observed} differs from {target}")
 
