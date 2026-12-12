@@ -22,11 +22,13 @@ The verifier checks the task IDs and sample counts, rebuilds the published stati
 | Figure 2 and the three exploratory comparisons | `python -m scripts.generate_exploratory_observations_figure --verify` |
 | Figure 2 as three vector PDFs | `python -m scripts.generate_exploratory_observations_figure --output-dir ../compas-figures --metrics ../compas-figure-metrics.json` |
 | Main LiveCodeBench comparison and paired tests | `python -m scripts.recompute_statistics --experiment lcb_primary_raw_budget` |
-| All seeds, the random split, SWE-bench, model families, ablations, and sensitivities | `python -m scripts.recompute_statistics --all` |
-| Main tables, resource estimates, bootstrap intervals, and five-seed ranks | `python -m scripts.generate_paper_table_stats` |
+| All seeds, the random split, SWE-bench, model families, the six original ablations, and sensitivities | `python -m scripts.recompute_statistics --all` |
+| Main tables including all seven Table 6 variants, resource estimates, bootstrap intervals, and five-seed ranks | `python -m scripts.generate_paper_table_stats` |
 | Six-group breakdown across five seeds | `python -m scripts.compute_group_breakdown --all` |
 | Reported control scores, validation summary, and raw-token router budget | `python -m scripts.analyze_search_controls` |
 | Predicted difficulty, prompt assignments, and task-level cases | `python -m scripts.verify_router_analysis`, `python -m scripts.verify_prompt_materials`, `python -m scripts.verify_case_studies` |
+
+For Table 6, run `python -m scripts.generate_paper_table_stats` and inspect `ablation_seed42` in `data/paper_table_stats.json`. The script recomputes full COMPAS and the six original variants from task records. For `No-Model-Probe`, it imports the reported Pass@1, 95% confidence interval, cost, and time from the `joint_no_probe_1m` row of `data/search_controls/reported_controls.csv`.
 
 The primary comparison uses 175 release-v6 tasks and a workload of ten outputs per task. Each task contributes equally to Pass@1. At temperature zero, the one deterministic output represents ten completions and its cost is charged ten times. The raw-budget router reaches 41.7% at $4.90 for search and deployment together. COMPAS reaches 52.8% at $4.92 and EcoTune reaches 45.9% at $36.57. The five-seed series keeps the original router counter at all five seeds, including seed 42. Its per-seed results can be inspected with `--experiment lcb_v6_seed42` and the other seed identifiers in the manifest.
 

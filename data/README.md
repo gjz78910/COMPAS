@@ -19,4 +19,4 @@ For newer LiveCodeBench records, the analysis prices the input and output counts
 
 ## Search controls
 
-`reported_controls.csv` lists the Pass@1 values for the supplementary controls, and `reported_validation.json` summarizes the validation decisions. The router's training token counts in `router_search.csv` reproduce its search cost at the study's model prices. [Reproduction commands](../README.md)
+`reported_controls.csv` lists the Pass@1 values for the supplementary controls, and `reported_validation.json` summarizes the validation decisions. For Table 6, the `joint_no_probe_1m` row also gives the Pass@1 interval bounds in percent, total cost in US dollars, and runtime in hours. The router's training token counts in `router_search.csv` reproduce its search cost at the study's model prices. [Reproduction commands](../README.md)

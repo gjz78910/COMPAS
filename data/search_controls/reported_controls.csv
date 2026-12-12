@@ -1,8 +1,8 @@
-control,pass_pct
-joint_2m,49.1
-config_only_1m,48.2
-prompt_only_1m,49.7
-joint_no_probe_1m,40.3
-interface_only,47.4
-fixed_flash,52.6
-fixed_pro,42.3
+control,pass_pct,ci95_low_pct,ci95_high_pct,cost_usd,runtime_hours
+joint_2m,49.1,,,,
+config_only_1m,48.2,,,,
+prompt_only_1m,49.7,,,,
+joint_no_probe_1m,40.3,33.1,47.7,7.07,19.9
+interface_only,47.4,,,,
+fixed_flash,52.6,,,,
+fixed_pro,42.3,,,,

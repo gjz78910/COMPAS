@@ -4,10 +4,12 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+from decimal import Decimal
 from pathlib import Path
 
 import numpy as np
 
+from scripts.analyze_search_controls import read_rows
 from scripts.recompute_statistics import run_scott_knott
 from src.config import MODEL_REGISTRY
 
@@ -242,6 +244,21 @@ def _swebench(manifest: dict) -> dict:
     return {"overall": _add_normalized_shades(overall), "by_difficulty": by_difficulty}
 
 
+def _reported_no_model_probe() -> dict:
+    """Read the published Table 6 aggregates for the joint three-way search."""
+    row, = (r for r in read_rows("reported_controls.csv") if r["control"] == "joint_no_probe_1m")
+    low, score, high = (float(Decimal(row[k]) / 100) for k in ("ci95_low_pct", "pass_pct", "ci95_high_pct"))
+    cost, hours = float(row["cost_usd"]), float(row["runtime_hours"])
+    if not (0 <= low <= score <= high <= 1 and 0 < cost < np.inf and 0 < hours < np.inf):
+        raise ValueError("Invalid No-Model-Probe summary")
+    return {
+        "source": "reported_controls.csv#joint_no_probe_1m",
+        "pass_at_1": {"value": score, "ci95": [low, high], "rank": None},
+        "cost_usd": {"value": cost, "ci95": None, "rank": None},
+        "runtime_hours": {"value": hours, "ci95": None, "rank": None},
+    }
+
+
 def _add_normalized_shades(table: dict) -> dict:
     """Add 5--25% color intensity from each column's actual value range."""
     for metric in ("pass_at_1", "cost_usd", "runtime_hours"):
@@ -332,7 +349,7 @@ def build_paper_table_stats(manifest: dict) -> dict:
                 "No-Prompt-Search", "No-History-Pack", "No-History-Compacting",
                 "No-Task-Grouping",
             },
-        )),
+        ) | {"No-Model-Probe": _reported_no_model_probe()}),
         "sensitivity_seed42": _add_normalized_shades(_single_seed(manifest, "lcb_sensitivity_seed42")),
     }
 

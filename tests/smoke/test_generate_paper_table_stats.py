@@ -177,6 +177,7 @@ def test_every_displayed_result_cell_is_locked_to_raw_data(manifest):
             "No-History-Compacting": (0.503, 4.81, 7.3),
             "No-Task-Grouping": (0.394, 15.81, 12.3),
             "No-Model-Selection": (0.440, 4.71, 6.3),
+            "No-Model-Probe": (0.403, 7.07, 19.9),
             "Full COMPAS": (0.528, 4.92, 9.9),
         },
         ("sensitivity_seed42",): {
@@ -192,6 +193,9 @@ def test_every_displayed_result_cell_is_locked_to_raw_data(manifest):
             "Full COMPAS": (0.528, 4.92, 9.9),
         },
     }
+    probe = stats["ablation_seed42"]["No-Model-Probe"]
+    assert probe["pass_at_1"]["ci95"] == [0.331, 0.477]
+    assert probe["source"] == "reported_controls.csv#joint_no_probe_1m"
     for path, rows in expected.items():
         table = stats
         for part in path:

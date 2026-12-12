@@ -1041,7 +1041,7 @@
         "value": 9.855392477379905,
         "ci95": null,
         "rank": null,
-        "shade_percent": 13.4
+        "shade_percent": 19.8
       }
     },
     "No-Model-Selection": {
@@ -1097,7 +1097,7 @@
         "value": 11.374968660341368,
         "ci95": null,
         "rank": null,
-        "shade_percent": 8.5
+        "shade_percent": 17.5
       }
     },
     "No-Prompt-Search": {
@@ -1125,7 +1125,7 @@
         "value": 12.437250146336027,
         "ci95": null,
         "rank": null,
-        "shade_percent": 5.0
+        "shade_percent": 16.0
       }
     },
     "No-History-Pack": {
@@ -1153,7 +1153,7 @@
         "value": 12.203508135345247,
         "ci95": null,
         "rank": null,
-        "shade_percent": 5.8
+        "shade_percent": 16.3
       }
     },
     "No-History-Compacting": {
@@ -1181,7 +1181,7 @@
         "value": 7.266354551845127,
         "ci95": null,
         "rank": null,
-        "shade_percent": 21.9
+        "shade_percent": 23.6
       }
     },
     "No-Task-Grouping": {
@@ -1209,7 +1209,31 @@
         "value": 12.303592529628013,
         "ci95": null,
         "rank": null,
-        "shade_percent": 5.4
+        "shade_percent": 16.2
+      }
+    },
+    "No-Model-Probe": {
+      "source": "reported_controls.csv#joint_no_probe_1m",
+      "pass_at_1": {
+        "value": 0.403,
+        "ci95": [
+          0.331,
+          0.477
+        ],
+        "rank": null,
+        "shade_percent": 6.3
+      },
+      "cost_usd": {
+        "value": 7.07,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 20.7
+      },
+      "runtime_hours": {
+        "value": 19.9,
+        "ci95": null,
+        "rank": null,
+        "shade_percent": 5.0
       }
     }
   },
