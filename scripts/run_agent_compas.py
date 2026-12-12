@@ -636,6 +636,7 @@ def _eval_many_routed_by_config(
     return rows, total_tokens, time.time() - t0
 
 
+# Appendix E.2. Evaluate the patch candidates on the repository mini-batch.
 def _eval_many_mini_batch(
     *,
     problems: list[CodeProblem],
@@ -1330,6 +1331,7 @@ def _best_entry(front: list[dict]) -> dict | None:
     return max(front, key=lambda row: (float(row.get("pass_at_1", 0.0)), -float(row.get("cost", 0.0))))
 
 
+# Online Testing Phase. Select a configuration for the repository task's group.
 def _select_group_config(
     offline_dir: Path,
     model_id: str,
@@ -1670,6 +1672,7 @@ def _wrap_evaluator_with_persistent_cache(raw_evaluator, cache_path: str, experi
     return cached_evaluator
 
 
+# Figure 1. Apply offline search and online routing to repository-level tasks.
 def run_agent_compas(args: argparse.Namespace) -> dict:
     if getattr(args, "run", None):
         valid_methods = {"default", "compas", "ecotune", "promisetune", "routellm"}

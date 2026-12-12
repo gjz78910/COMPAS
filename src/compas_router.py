@@ -78,6 +78,7 @@ class COMPASRouter:
         self._global_pareto_front = None  # list of {config_id, pass_at_1, cost}
     
     @staticmethod
+    # Sensitivity Analysis. Extract features available before generation for difficulty prediction.
     def _extract_difficulty_scalar_features(prompt: str, signature: str) -> np.ndarray:
         """Extract scalar difficulty signals from raw problem text.
 
@@ -152,6 +153,7 @@ class COMPASRouter:
         ])
         return np.concatenate([embeddings, scalars], axis=1)
 
+    # Sensitivity Analysis. Fit a difficulty classifier per task type using training labels.
     def fit_classifier(
         self,
         train_embeddings: np.ndarray,
@@ -322,6 +324,7 @@ class COMPASRouter:
         """Route a test problem to select a config (default alpha utility)."""
         return self.route_with_selection(query_embedding, selection="alpha")
 
+    # Online Testing Phase. Resolve the task group before choosing a configuration on its front.
     def route_with_selection(
         self,
         query_embedding: np.ndarray,
@@ -500,6 +503,7 @@ class COMPASRouter:
             return tt
         return None
 
+    # Online Testing Phase. If the fine-grained front is empty, try the coarser group.
     def _fallback_front(
         self,
         difficulty: str,
@@ -575,6 +579,7 @@ class COMPASRouter:
 
         raise ValueError(f"Unknown selection strategy: {selection}")
     
+    # Equation (3). Reuse the difficulty weight to rank configurations within this front.
     def _alpha_select(self, pareto_front: list[dict], alpha: float) -> dict:
         """Select config from Pareto front using α-utility.
         
@@ -613,6 +618,7 @@ class COMPASRouter:
         best_idx = np.argmax(utilities)
         return pareto_front[best_idx]
     
+    # Stage 2. Discard candidates dominated in quality and cost before applying the routing rule.
     def _compute_pareto_front(self, configs: list[dict]) -> list[dict]:
         """Compute Pareto front from configs (maximize pass@1, minimize cost).
 

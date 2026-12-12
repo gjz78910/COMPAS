@@ -11,6 +11,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+# Tables 6 and 7. Each switch isolates a search component or a grouping choice.
+
 VALID_COMPONENTS: frozenset[str] = frozenset({
     "history-pack",        # disable phase-2 history pack (start from zero_shot seed only)
     "no-prompt-opt",       # fix instruction; evolve sampling params only

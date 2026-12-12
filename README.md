@@ -22,7 +22,7 @@ python -m scripts.verify_artifact
 The verifier should finish with the following line.
 
 ```text
-verified 12 comparisons, 64 raw result files, and 226 release files
+verified 12 comparisons, 64 raw result files, and 230 release files
 ```
 
 For a closer look at individual results, follow **Reproduce without API** below. To collect new results, use **Reproduce with API**, where model calls incur charges.
@@ -56,6 +56,9 @@ python -c "from rpy2.robjects.packages import importr; importr('ScottKnottESD');
 **Effectiveness and robustness on LiveCodeBench (Tables 3 and 4)**
 
 For the main comparison, use `lcb_primary_raw_budget`. On the 175 test problems, COMPAS reaches 52.8% Pass@1 at a total cost of $4.92, compared with 45.9% at $36.57 for EcoTune.
+
+To inspect the configurations used at test time, see [final settings](data/final_settings.csv). Each row gives the method, model, prompt and strategy IDs, decoding settings, and task count for one configuration. For the associated tasks, match the configuration ID against the results in the manifest. To regenerate the list, run `python -m scripts.list_settings`. To check which values occurred in the non-test records for Figure 2, run `python -m scripts.list_settings --observed`.
+
 For the five-seed comparison, use the five `lcb_v6_seed*` entries. As described in Appendix C, RouteLLM uses a raw-token budget in the main comparison and a price-adjusted budget across the five seeds.
 
 ```bash
@@ -238,6 +241,14 @@ python -m scripts.run_lcb_ablation \
     --dataset-path results/lcb_joint/eval_dataset.jsonl --output-dir results/lcb_joint
 ```
 
+After the search, recompute the Table 6 metrics from the task outcomes and the Appendix E.2 validation counts from the round traces.
+
+```bash
+python -m scripts.summarize_lcb_run results/lcb_joint/lcb_results.json --traces results/lcb_joint
+```
+
+For a combined validation count, supply one directory per search after `--traces`. To compute only the task metrics, omit that option.
+
 ### Generalization: SWE-bench Verified-mini (50 held-out tasks)
 
 The study uses the 44 training IDs and 50 test IDs included in `data/`.
@@ -260,6 +271,7 @@ export OPENAI_BASE_URL=https://api.deepseek.com
 # Default
 python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
     --model-id deepseek-v4-pro --model-pool deepseek-v4-pro \
+    --default-sampling-id t1.0_p1.0_f0.0 \
     --swebench-dataset princeton-nlp/SWE-bench_Verified --swebench-split test \
     --swebench-sample-mode random --seed 123 --n-train 44 --n-test 50 \
     --train-ids-file data/swebench_split/train_ids_seed123_outside_verified_mini.txt \
@@ -275,6 +287,7 @@ python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
 # step) and reuse its saved progress file below.
 python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
     --model-id deepseek-v4-pro --model-pool deepseek-v4-pro \
+    --default-sampling-id t1.0_p1.0_f0.0 \
     --swebench-dataset princeton-nlp/SWE-bench_Verified --swebench-split test \
     --swebench-sample-mode random --seed 123 --n-train 0 --n-test 44 \
     --test-ids-file data/swebench_split/train_ids_seed123_outside_verified_mini.txt \
@@ -283,6 +296,7 @@ python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
 
 python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
     --model-id deepseek-v4-pro --model-pool deepseek-v4-pro \
+    --default-sampling-id t1.0_p1.0_f0.0 \
     --swebench-dataset princeton-nlp/SWE-bench_Verified --swebench-split test \
     --swebench-sample-mode random --seed 123 --n-train 44 --n-test 50 \
     --train-ids-file data/swebench_split/train_ids_seed123_outside_verified_mini.txt \
@@ -294,7 +308,8 @@ python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
 
 # RouteLLM
 python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
-    --model-id deepseek-v4-pro --model-pool deepseek-v4-pro \
+    --model-id deepseek-v4-pro --model-pool deepseek-v4-flash,deepseek-v4-pro \
+    --default-sampling-id t1.0_p1.0_f0.0 \
     --swebench-dataset princeton-nlp/SWE-bench_Verified --swebench-split test \
     --swebench-sample-mode random --seed 123 --n-train 44 --n-test 50 \
     --train-ids-file data/swebench_split/train_ids_seed123_outside_verified_mini.txt \
@@ -305,6 +320,7 @@ python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
 # EcoTune
 python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
     --model-id deepseek-v4-pro --model-pool deepseek-v4-pro \
+    --default-sampling-id t1.0_p1.0_f0.0 \
     --swebench-dataset princeton-nlp/SWE-bench_Verified --swebench-split test \
     --swebench-sample-mode random --seed 123 --n-train 44 --n-test 50 \
     --train-ids-file data/swebench_split/train_ids_seed123_outside_verified_mini.txt \
@@ -315,6 +331,7 @@ python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
 # PromiseTune
 python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
     --model-id deepseek-v4-pro --model-pool deepseek-v4-pro \
+    --default-sampling-id t1.0_p1.0_f0.0 \
     --swebench-dataset princeton-nlp/SWE-bench_Verified --swebench-split test \
     --swebench-sample-mode random --seed 123 --n-train 44 --n-test 50 \
     --train-ids-file data/swebench_split/train_ids_seed123_outside_verified_mini.txt \

@@ -48,6 +48,7 @@ def create_evaluator(
     )
 
 
+# Stage 2. Load prior search feedback to seed reflection for the current group.
 def _load_phase2_history_pack(path: str) -> dict[str, list[dict]]:
     if not path:
         return {}
@@ -236,6 +237,7 @@ def _phase2_budget_cap_size(
     return min(int(group_size), max(min_group_size, budget_cap))
 
 
+# Appendix E.2. Bound both batches by the available tasks and the group's remaining budget.
 def _phase2_safe_batch_sizes(
     *,
     budget_tokens: int,
@@ -287,6 +289,7 @@ def _default_phase2_max_batch_total(model_pool: list[str]) -> int:
     return 10 if is_mistral else 8
 
 
+# Figure 1. Probe the model pool first, then tune prompt and decoding for each group.
 def run_compas_search(
     train_problems: list[CodeProblem],
     model_pool: Optional[list[str]] = None,
@@ -591,6 +594,7 @@ def run_compas_search(
         # (Easy favors cost, Hard favors quality; see src/compas_router.py).
         _P1_ALPHA_BY_DIFFICULTY = {"Easy": 0.2, "Medium": 0.5, "Hard": 0.8}
 
+        # Equation (1). Combine normalized quality and inverse cost with the group's quality weight.
         def _select_cost_aware_model(
             group_id: str, difficulty: str, scores: dict[str, float]
         ) -> tuple[str, str]:

@@ -7,6 +7,7 @@ from src.config import PipelineConfig, SamplingParams
 from src.compas_phase2 import _seed_candidate
 
 
+# Table 6, No-Model-Probe. Seed each group with a complete candidate and charge its evaluation.
 def initialize_groups(groups, model_pool, seed, evaluate, output_dir, budget):
     path = Path(output_dir) / 'joint_initialization.json'
     assignments = list(model_pool) * ((len(groups) + len(model_pool) - 1) // len(model_pool))

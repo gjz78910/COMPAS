@@ -236,6 +236,7 @@ def _initial_seed_top_p() -> float:
     return 0.55 if _agent_repair_mode() else _DEFAULT_TOP_P
 
 
+# Stage 2. Start from the seed instruction and decoding parameters before reflection.
 def _seed_candidate(*, fix_sampling: bool = False) -> dict:
     """Initial phase-2 candidate; fixed-sampling modes freeze at the real Default
     replay config (t0.0/p0.55/f0.0 for LCB), not an arbitrary seed value —
@@ -732,6 +733,7 @@ def _bucket_problems_by_difficulty(problems: list) -> dict[str, list]:
     return buckets
 
 
+# Appendix E.2. Separate examples used to propose changes from held-out validation tasks.
 def _split_problem_bucket(
     problems: list,
     *,
@@ -1924,6 +1926,7 @@ def _sort_key_success(record: dict) -> tuple:
     return (-ratio, tok_key, run_key)
 
 
+# Stage 2. Choose diverse examples within the context limit to inform the next proposal.
 def _select_diverse_records(records: list[dict], limit: int, is_failure: bool) -> list[dict]:
     if limit <= 0 or not records:
         return []
@@ -2391,6 +2394,7 @@ def _target_metrics_for_front(
     return score, cost
 
 
+# Stage 2. Preserve nondominated quality and cost estimates for subsequent routing.
 def _update_target_front(
     front: list[dict],
     entry: dict,
@@ -2519,6 +2523,7 @@ def _coerce_joint_sampling_fields(
 
 
 
+# Stage 2. Combine task outcomes and search history to propose instruction and decoding updates.
 def reflect_v3_joint(
     backend,
     current_candidate: dict,
@@ -4092,6 +4097,7 @@ def _should_update_best_seen(
     return recheck_performed and mini_new_pass > best_seen_score_current_batch + 1e-9
 
 
+# Equation (2). Evaluate the acceptance predicate on one batch, including cost and tie checks.
 def _score_cost_decision(
     old_score_sum: float,
     new_score_sum: float,
@@ -4692,6 +4698,7 @@ def _optional_candidate_float(value: object) -> Optional[float]:
         return None
 
 
+# Stage 2. Restrict the historical front to accepted candidates for this target.
 def _accepted_target_history_pareto(adapter) -> tuple[list[tuple], set[tuple]]:
     pareto: list[tuple] = []
     accepted_signatures: set[tuple] = set()
@@ -5353,6 +5360,7 @@ class CodeGenPhase2AdapterJoint:
             objective_scores=objective_scores,
         )
 
+    # Stage 2. Associate execution feedback with the candidate that produced each output.
     def make_reflective_dataset(self, candidate: dict, eval_batch, components_to_update: list) -> dict:
         del candidate, components_to_update
         records = []
@@ -5394,6 +5402,7 @@ class CodeGenPhase2AdapterJoint:
             records.append(rec)
         return {_JOINT_TARGET: records}
 
+    # Equation (2). Test the proposal against its parent before updating the search state.
     def propose_new_texts(self, candidate: dict, reflective_dataset, components_to_update: list) -> dict:
         def _missing_trace_details(rec: dict) -> bool:
             if not rec:
@@ -5947,6 +5956,7 @@ class CodeGenPhase2AdapterJoint:
                         "candidate_pool_size": len(self.holdout_problems),
                     }
                 if gate_problems:
+                    # Equation (2), second condition. Evaluate both configurations on the same held-out tasks.
                     gate_items = [_problem_record(p) for p in gate_problems]
                     parent_eval = self._evaluate_parent_cached(gate_items, candidate, "gate_parent")
                     parent_pass = (
@@ -6601,6 +6611,7 @@ def confirm_checkpoint_incumbent_only(
 # ---------------------------------------------------------------------------
 
 
+# Figure 1, Stage 2. Run the group search and collect candidates for its quality-cost front.
 def run_compas_phase2_search(
     problems_by_difficulty: dict,
     evaluate_func: Callable,

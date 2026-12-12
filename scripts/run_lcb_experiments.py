@@ -1120,6 +1120,7 @@ def _release_workflow_backends(
     _release_backend("large", large_backend)
 
 
+# Experimental Setup. Keep training and test splits separate throughout search and routing.
 def run_lcb_workflow(
     n_train: int = 20,
     n_test: int = 10,
@@ -2725,6 +2726,7 @@ def run_lcb_workflow(
             flush=True,
         )
 
+        # Online Testing Phase. Record the outcome of applying the selected configuration to this task.
         def _record_route_result(
             index: int,
             problem: CodeProblem,

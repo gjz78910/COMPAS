@@ -31,6 +31,7 @@ def group_weight(group: GroupSpec) -> int:
     return DIFFICULTY_WEIGHTS[normalize_difficulty(group.difficulty)]
 
 
+# Appendix E.2. Divide the remaining search tokens in proportion to the group weights.
 def allocate_weighted_tokens(total_tokens: int, groups: list[GroupSpec]) -> dict[str, int]:
     if total_tokens <= 0 or not groups:
         return {g.group_id: 0 for g in groups}
@@ -61,6 +62,7 @@ def allocate_weighted_tokens(total_tokens: int, groups: list[GroupSpec]) -> dict
     return out
 
 
+# Difficulty-Aware Search. Form the probe groups before comparing models on shared tasks.
 def build_model_probe_groups(problems: list[CodeProblem]) -> list[GroupSpec]:
     by_difficulty: dict[str, list[CodeProblem]] = {d: [] for d in DIFFICULTY_ORDER}
     for problem in problems:
