@@ -22,7 +22,7 @@ python -m scripts.verify_artifact
 The verifier should finish with the following line.
 
 ```text
-verified 12 comparisons, 64 raw result files, and 230 release files
+verified 12 comparisons, 64 raw result files, and 231 release files
 ```
 
 For a closer look at individual results, follow **Reproduce without API** below. To collect new results, use **Reproduce with API**, where model calls incur charges.
@@ -97,6 +97,7 @@ For Table 6, run `python -m scripts.generate_paper_table_stats` and inspect `abl
 
 For the prompt-only and decoding-only reruns in Appendix A, inspect `prompt_only_1m` and `config_only_1m` in the same CSV.
 These rerun `No-Decoding-Search` and `No-Prompt-Search`, respectively.
+To match each reported score to the models and decoding settings in Appendix A, Table 4, join [control settings](data/search_controls/final_settings.csv) to [control scores](data/search_controls/reported_controls.csv) on `control`. Each score covers the entire control, including all its settings.
 
 ```bash
 python -m scripts.recompute_statistics --experiment lcb_component_ablation_seed42
