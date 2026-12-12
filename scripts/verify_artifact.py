@@ -40,7 +40,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MANIFEST = ROOT / "data/raw_results/manifest.json"
 DEFAULT_CHECKSUMS = ROOT / "data/raw_results/SHA256SUMS"
 DEFAULT_DERIVED = ROOT / "data/paper_table_stats.json"
-DEFAULT_RELEASE_CHECKSUMS = ROOT / "SHA256SUMS"
+DEFAULT_RELEASE_CHECKSUMS = ROOT / "data/SHA256SUMS"
 
 
 def _intentional_files() -> set[str]:

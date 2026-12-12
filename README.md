@@ -1,13 +1,26 @@
 # COMPAS
 
-COMPAS learns how to configure code generation under a search budget. It first probes a model pool for each task group, then tunes the selected model's prompt and decoding settings together. At deployment it reuses a configuration learned for the new task's group. This repository accompanies *COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation* (AAAI-27).
+**COMPAS** (**C**ode-generation **O**ptimization over **M**odels,
+**P**rompts, **A**nd Decoding **S**ettings) is a budgeted method that learns
+difficulty-aware model, prompt, and decoding settings from failure feedback.
+It first uses a cheap, capped probe to select a model per difficulty group,
+then jointly evolves prompts and decoding settings while tracking quality
+against token cost. At test time, COMPAS routes each task to its group's quality-cost front.
 
-## Recompute the published results
+This repository accompanies *COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation* (AAAI-27).
+To check the published results, start with the archived task outcomes and reported controls.
+To run new experiments, use the LiveCodeBench and SWE-bench Verified-mini commands below.
 
-Run the following commands from the repository root. The analysis uses the archived task outcomes. It requires network access during installation and runs offline thereafter.
+## Reviewer Quick Start (offline, no API cost)
+
+From the repository root, verify the archived results, prompts, cases, statistical ranks,
+and the files in this release. Once installed, the verifier runs offline and leaves the archived results unchanged. Allow about 10–20 minutes for first-time environment setup,
+less than one minute for verification, and roughly 2 GB for the Conda
+environment. Network access is needed only while creating the environment and
+installing the R package.
 
 ```bash
-conda env create -f environment-stats.yml
+conda env create -f scripts/environment-stats.yml
 conda activate compas-artifact-stats
 export PATH="$CONDA_PREFIX/bin:$PATH"
 Rscript -e "install.packages('ScottKnottESD', repos='https://cloud.r-project.org', dependencies=FALSE)"
@@ -15,28 +28,164 @@ Rscript -e "stopifnot(as.character(packageVersion('ScottKnottESD')) == '2.0.3')"
 python -m scripts.verify_artifact
 ```
 
-The verifier checks the task IDs and sample counts, rebuilds the published statistics, and validates the release checksums. For the five-seed rankings, it uses the parametric Scott–Knott ESD test in version 2.0.3. To inspect a particular result, run the corresponding command below.
+The verifier should finish with the following line.
 
-| Result in the paper | Command |
+```text
+verified 12 comparisons, 64 raw result files, and 227 release files
+```
+
+For a closer look at individual results, follow **Reproduce without API** below. To collect new results, use **Reproduce with API**, where model calls incur charges.
+
+## Project Structure
+
+| Root entry | Purpose |
 |---|---|
-| Figure 2 and the three exploratory comparisons | `python -m scripts.generate_exploratory_observations_figure --verify` |
-| Figure 2 as three vector PDFs | `python -m scripts.generate_exploratory_observations_figure --output-dir ../compas-figures --metrics ../compas-figure-metrics.json` |
-| Main LiveCodeBench comparison and paired tests | `python -m scripts.recompute_statistics --experiment lcb_primary_raw_budget` |
-| All seeds, the random split, SWE-bench, model families, the six original ablations, and sensitivities | `python -m scripts.recompute_statistics --all` |
-| Main tables including all seven Table 6 variants, resource estimates, bootstrap intervals, and five-seed ranks | `python -m scripts.generate_paper_table_stats` |
-| Six-group breakdown across five seeds | `python -m scripts.compute_group_breakdown --all` |
-| Reported control scores, validation summary, and raw-token router budget | `python -m scripts.analyze_search_controls` |
-| Predicted difficulty, prompt assignments, and task-level cases | `python -m scripts.verify_router_analysis`, `python -m scripts.verify_prompt_materials`, `python -m scripts.verify_case_studies` |
+| [data/](data/README.md) | Task outcomes, reported controls, prompts, examples, derived statistics, and checksums. |
+| [scripts/](scripts/) | Experiment runners, analysis commands, the [offline environment](scripts/environment-stats.yml), and [model evaluation dependencies](scripts/requirements.txt). |
+| [src/](src/) | COMPAS, shared evaluation code, model configuration, and baseline implementations. |
+| [tests/](tests/) | Offline smoke tests and unit tests. |
+| `.gitignore` | Keeps local caches, environments, and generated results out of commits. |
+| [LICENSE](LICENSE) | MIT license for COMPAS. |
+| [README.md](README.md) | Setup, verification, and experiment commands. |
+
+To follow the two search stages, start with [compas_offline_runner.py](src/compas_offline_runner.py), which selects a model for each group.
+Then [compas_phase2.py](src/compas_phase2.py) uses [GEPA](src/third_party/gepa/) to tune the prompt and decoding settings together.
+For the baseline comparison, [PromiseTune](src/third_party/promisetune/) provides the upstream tuner.
+
+## Reproduce without API (no cost, no API key)
+
+**Setup**
+
+After completing the quick start, keep the same Conda environment active for the commands below.
+To check that Python can load the R package used for ranking, run
+
+```bash
+python -c "from rpy2.robjects.packages import importr; importr('ScottKnottESD'); print('OK')"
+```
+
+**Effectiveness and robustness on LiveCodeBench (Tables 3 and 4)**
+
+For the main comparison, use `lcb_primary_raw_budget`. On the 175 test problems, COMPAS reaches 52.8% Pass@1 at a total cost of $4.92, compared with 45.9% at $36.57 for EcoTune.
+For the five-seed comparison, use the five `lcb_v6_seed*` entries. As described in Appendix C, RouteLLM uses a raw-token budget in the main comparison and a price-adjusted budget across the five seeds.
+
+```bash
+# Table 3, left. Main comparison and paired tests.
+python -m scripts.recompute_statistics --experiment lcb_primary_raw_budget
+
+# Table 3, middle. Random split.
+python -m scripts.recompute_statistics --experiment lcb_random_split_seed42
+
+# Table 3, right. Five search seeds.
+for seed in 42 7 123 2024 31337; do
+    python -m scripts.recompute_statistics --experiment "lcb_v6_seed${seed}"
+done
+
+# Table 4. Group means and Scott–Knott ESD ranks.
+python -m scripts.compute_group_breakdown --experiment lcb_v6_seed42
+```
+
+**Generalization (Table 5)**
+
+To check the repository-level results, compare the number of resolved tasks on SWE-bench Verified-mini.
+Then use the Devstral and Qwen3.5 runs to check generalization across model families.
+
+```bash
+# COMPAS resolves 38 of 50 tasks.
+python -m scripts.recompute_statistics --experiment swebench_verified_mini_seed123
+
+# COMPAS reaches 27.1% on Devstral and 40.6% on Qwen3.5.
+python -m scripts.recompute_statistics --experiment lcb_devstral_seed42
+python -m scripts.recompute_statistics --experiment lcb_qwen_seed42
+```
+
+**Component ablation (Table 6 and Appendix A)**
 
 For Table 6, run `python -m scripts.generate_paper_table_stats` and inspect `ablation_seed42` in `data/paper_table_stats.json`. The script recomputes full COMPAS and the six original variants from task records. For `No-Model-Probe`, it imports the reported Pass@1, 95% confidence interval, cost, and time from the `joint_no_probe_1m` row of `data/search_controls/reported_controls.csv`.
 
-The primary comparison uses 175 release-v6 tasks and a workload of ten outputs per task. Each task contributes equally to Pass@1. At temperature zero, the one deterministic output represents ten completions and its cost is charged ten times. The raw-budget router reaches 41.7% at $4.90 for search and deployment together. COMPAS reaches 52.8% at $4.92 and EcoTune reaches 45.9% at $36.57. The five-seed series keeps the original router counter at all five seeds, including seed 42. Its per-seed results can be inspected with `--experiment lcb_v6_seed42` and the other seed identifiers in the manifest.
+For the prompt-only and decoding-only reruns in Appendix A, inspect `prompt_only_1m` and `config_only_1m` in the same CSV.
+These rerun `No-Decoding-Search` and `No-Prompt-Search`, respectively.
 
-## Run new model evaluations
+```bash
+python -m scripts.recompute_statistics --experiment lcb_component_ablation_seed42
+python -m scripts.compute_group_breakdown --experiment lcb_component_ablation_seed42
+python -m scripts.analyze_search_controls
+```
 
-The commands below require provider access and incur usage charges. Search and generation can vary across runs even with the same seed. Use Python 3.10, install `requirements.txt`, and set `DEEPSEEK_API_KEY` in the environment. Keep each run's outputs and evaluation cache together so interrupted runs resume the same configuration. For the offline statistics, use the pinned analysis environment above.
+**Sensitivity analysis (Table 7)**
 
-### LiveCodeBench
+To compare grouping, routing, budget, reflection, and front selection, run the sensitivity analysis.
+Then check the predicted difficulty labels against the released labels.
+
+```bash
+python -m scripts.recompute_statistics --experiment lcb_sensitivity_seed42
+python -m scripts.verify_router_analysis
+```
+
+**Raw token accounting (offline, online, input, and output)**
+
+To separate search from test costs, inspect the token counts for the main comparison or all archived experiments.
+For comparisons at ten outputs per task, the analysis charges ten times the cost of the single temperature-zero output. For details on token accounting, see the [data guide](data/README.md).
+
+```bash
+python -m scripts.compute_token_accounting --experiment lcb_primary_raw_budget
+python -m scripts.compute_token_accounting --all
+```
+
+**Supplementary evidence for Figure 2 and the prompt library**
+
+Figure 2 uses 880 release-v5 problems. To check that these exclude all 175 v6-only test tasks, verify the exploratory records before generating the three plots.
+Then check the prompt assignments and examples against the recorded results.
+
+```bash
+python -m scripts.generate_exploratory_observations_figure --verify
+python -m scripts.generate_exploratory_observations_figure --output-dir ../compas-figures --metrics ../compas-figure-metrics.json
+python -m scripts.verify_prompt_materials
+python -m scripts.verify_case_studies
+```
+
+**Whole-artifact checks**
+
+To check all 12 comparisons together, run the following commands.
+The second command regenerates `data/paper_table_stats.json` and `data/statistical_ranks.csv`, so use a clean copy when rebuilding those files.
+
+```bash
+python -m scripts.recompute_statistics --all
+python -m scripts.generate_paper_table_stats
+python -m scripts.verify_artifact
+```
+
+## Reproduce with API (real cost, real API key)
+
+To run new evaluations, create a separate Python environment in the repository root.
+
+```bash
+python3.10 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r scripts/requirements.txt
+```
+
+Before paying for model calls, run the synthetic pipeline and unit tests.
+
+```bash
+python -m pytest -c tests/pytest.ini tests/smoke/test_compas_full_pipeline.py tests/smoke/test_lcb_eval_harness.py
+python -m pytest -c tests/pytest.ini tests/unit/
+```
+
+For the main experiment, set `DEEPSEEK_API_KEY` in your environment using a key from [DeepSeek](https://platform.deepseek.com).
+For other providers, check `MODEL_REGISTRY` in [src/config.py](src/config.py).
+To resume a run, keep its output directory and evaluation cache together. A cache miss can trigger a paid call, so use the offline commands above to inspect published results.
+
+Allow about 5.5 GB for LiveCodeBench and additional disk space for each SWE-bench task image.
+To check the API setup before a full run, evaluate one problem and inspect `pass_at_1` in `results/setup_check/default_config_results.json`.
+
+```bash
+python -m scripts.run_lcb_default \
+    --model-id deepseek-v4-flash --sampling-id default_decoding \
+    --test-version v6 --n-test 1 --n-samples-online 1 \
+    --output-dir results/setup_check
+```
+
+### Effectiveness and Robustness on LiveCodeBench (175 problems)
 
 The main experiment trains on 880 release-v5 tasks and tests on 175 new release-v6 tasks. The following commands use the study's five methods.
 
@@ -86,11 +235,33 @@ python -m scripts.run_lcb_experiments \
     --output-dir results/lcb_promisetune
 ```
 
-The supplementary control table reports the scores summarized by `python -m scripts.analyze_search_controls`. To run a new control, use `python -m scripts.run_lcb_ablation --help` for model, grouping, budget, and reflection settings.
+For the random split, replace the split and size flags with `--train-version random30 --test-version random30 --n-train 90 --n-test 90` and use fresh output and cache paths.
+For component ablations and sensitivity studies, run `python -m scripts.run_lcb_ablation --help` to inspect the available settings.
+For example, to search jointly over models, prompts, and decoding settings, run
 
-### SWE-bench Verified-mini
+```bash
+python -m scripts.run_lcb_ablation \
+    --model-id deepseek-v4-flash --model-pool deepseek-v4-flash,deepseek-v4-pro \
+    --train-version release_v5 --test-version v6 --problem-type all \
+    --n-train 880 --n-test 175 --max-tokens 1000000 --seed 42 \
+    --n-samples 1 --n-samples-online 10 --joint-model-search --raw-token-budget \
+    --dataset-path results/lcb_joint/eval_dataset.jsonl --output-dir results/lcb_joint
+```
 
-The study uses the 44 training IDs and 50 test IDs included in `data/`. The agent uses the OpenAI-compatible provider interface. Export its key and base URL before running the commands. The official task images require a container runtime and disk space for the images.
+### Generalization: SWE-bench Verified-mini (50 held-out tasks)
+
+The study uses the 44 training IDs and 50 test IDs included in `data/`.
+For these runs, `mini-swe-agent` uses an OpenAI-compatible provider interface and the official task images require a container runtime.
+If you use Singularity or Apptainer, the following optional settings let repeated evaluations reuse converted images.
+
+```bash
+export MSWEA_SINGULARITY_EXECUTABLE="$PWD/scripts/singularity_locked.sh"
+export COMPAS_SINGULARITY_SIF_CACHE_DIR="$PWD/cache/singularity_sif"
+export COMPAS_SINGULARITY_LOCK_DIR="$PWD/cache/singularity_locks"
+```
+
+Next, set the provider credentials and run each method from the repository root.
+For COMPAS, first run Default on the training pool to identify the tasks used for tuning.
 
 ```bash
 export OPENAI_API_KEY="$DEEPSEEK_API_KEY"
@@ -162,4 +333,7 @@ python -m scripts.run_agent_compas --agent-backend mini-swe-agent \
     --output-dir results/swebench_promisetune
 ```
 
-The data guide describes the archived inputs and cost conventions. COMPAS is released under the MIT license. The bundled GEPA and PromiseTune components retain their upstream licenses. [Data guide](data/README.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_LICENSES.md)
+## License
+
+COMPAS uses the [MIT license](LICENSE).
+The bundled GEPA and PromiseTune components retain their respective MIT and Apache 2.0 licenses. See the [third-party notices](src/third_party/THIRD_PARTY_LICENSES.md) for attribution and the [GEPA patch notes](src/third_party/gepa/PATCHES.md) for local changes.
