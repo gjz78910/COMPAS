@@ -31,7 +31,7 @@ python -m scripts.verify_artifact
 The verifier should finish with the following line.
 
 ```text
-verified 12 comparisons, 64 raw result files, and 227 release files
+verified 12 comparisons, 64 raw result files, and 226 release files
 ```
 
 For a closer look at individual results, follow **Reproduce without API** below. To collect new results, use **Reproduce with API**, where model calls incur charges.
@@ -44,7 +44,6 @@ For a closer look at individual results, follow **Reproduce without API** below.
 | [scripts/](scripts/) | Experiment runners, analysis commands, the [offline environment](scripts/environment-stats.yml), and [model evaluation dependencies](scripts/requirements.txt). |
 | [src/](src/) | COMPAS, shared evaluation code, model configuration, and baseline implementations. |
 | [tests/](tests/) | Offline smoke tests and unit tests. |
-| `.gitignore` | Keeps local caches, environments, and generated results out of commits. |
 | [LICENSE](LICENSE) | MIT license for COMPAS. |
 | [README.md](README.md) | Setup, verification, and experiment commands. |
 
