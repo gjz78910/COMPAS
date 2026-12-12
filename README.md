@@ -1,17 +1,8 @@
 # COMPAS
 
-**COMPAS** (**C**ode-generation **O**ptimization over **M**odels,
-**P**rompts, **A**nd Decoding **S**ettings) is a budgeted method that learns
-difficulty-aware model, prompt, and decoding settings from failure feedback.
-It first uses a cheap, capped probe to select a model per difficulty group,
-then jointly evolves prompts and decoding settings while tracking quality
-against token cost. At test time, COMPAS routes each task to its group's quality-cost front.
+**COMPAS** (**C**ode-generation **O**ptimization over **M**odels, **P**rompts, **A**nd Decoding **S**ettings) optimizes the quality-cost trade-off in code generation under a fixed search budget. To account for differences in task difficulty, COMPAS first selects a model for each task group and then tunes its prompt and decoding settings to balance quality and cost. At test time, it routes each task to a configuration learned for its group. For details, see our [AAAI-27 paper on arXiv](https://arxiv.org/abs/2608.04336).
 
-This repository accompanies *COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation* (AAAI-27).
-To check the published results, start with the archived task outcomes and reported controls.
-To run new experiments, use the LiveCodeBench and SWE-bench Verified-mini commands below.
-
-## Reviewer Quick Start (offline, no API cost)
+## Quick Start (offline, no API cost)
 
 From the repository root, verify the archived results, prompts, cases, statistical ranks,
 and the files in this release. Once installed, the verifier runs offline and leaves the archived results unchanged. Allow about 10–20 minutes for first-time environment setup,
